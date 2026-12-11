@@ -31,11 +31,15 @@ const Carousel = ({
   }, [autoSlide]);
 
   useEffect(() => {
-    if (!playing || numImages < 2) return;
+    if (!playing || numImages < 2) {
+      return;
+    }
+
     const timer = setInterval(
       () => setCurr((i) => (i + 1) % numImages),
       autoSlideInterval,
     );
+
     return () => clearInterval(timer);
   }, [playing, numImages, autoSlideInterval]);
 
@@ -45,7 +49,9 @@ const Carousel = ({
       aria-label="Фотогалерея"
       className="relative mb-10 overflow-hidden"
       onFocus={(event) => {
-        if (event.target.matches(':focus-visible')) setPlaying(false);
+        if (event.target.matches(':focus-visible')) {
+          setPlaying(false);
+        }
       }}
       onMouseEnter={() => setPlaying(false)}
     >

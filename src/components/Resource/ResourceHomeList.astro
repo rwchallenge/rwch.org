@@ -3,11 +3,13 @@ import { getCollection } from 'astro:content';
 
 import Bg from '@/components/Bg';
 import Container from '@/components/Container';
+
 import {
   SectionHeader,
   SectionHeaderSummary,
   SectionHeaderTitle,
 } from '@/components/SectionHeader';
+
 import ResourceHomeCard from './ResourceHomeCard.astro';
 
 const resources = await getCollection('resources');

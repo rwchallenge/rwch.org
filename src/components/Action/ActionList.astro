@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import Bg from '@/components/Bg';
 import Container from '@/components/Container';
 import ActionCard from './ActionCard.astro';
+
 import {
   SectionHeader,
   SectionHeaderSummary,
@@ -92,11 +93,14 @@ const actions = data
           const categoryKey = CategoryMap.filter(
             (cm) => cm.key === item.category,
           )[0].key as CategoryKey;
+
           const categoryVal = CategoryMap.filter(
             (cm) => cm.key === item.category,
           )[0].value;
+
           const statusKey = StatusMap.filter((cm) => cm.key === item.status)[0]
             .key as StatusKey;
+
           const statusVal = StatusMap.filter((cm) => cm.key === item.status)[0]
             .value;
 

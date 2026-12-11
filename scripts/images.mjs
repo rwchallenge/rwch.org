@@ -1,6 +1,7 @@
 import process from 'node:process';
 import console from 'node:console';
 import { createHash } from 'node:crypto';
+
 import {
   existsSync,
   globSync,
@@ -10,6 +11,7 @@ import {
   statSync,
   writeFileSync,
 } from 'node:fs';
+
 import { dirname, join } from 'node:path';
 
 const archive = 'originals';
@@ -34,20 +36,29 @@ function save(path, data) {
 }
 
 async function prepare() {
-  if (!existsSync(archive)) return;
+  if (!existsSync(archive)) {
+    return;
+  }
+
   const previous = existsSync(cache)
     ? JSON.parse(readFileSync(cache, 'utf8'))
     : {};
+
   const records = {};
   let changed = 0;
   let sharp;
+
   for (const file of globSync('**/*', { cwd: archive })) {
-    if (!/\.jpe?g$/i.test(file)) continue;
+    if (!/\.jpe?g$/i.test(file)) {
+      continue;
+    }
+
     const source = join(archive, file);
     const target = join('src/content', file);
     const input = [maxSide, quality, stamp(source)].join(':');
     const output = existsSync(target) ? stamp(target) : null;
     const last = previous[file];
+
     if (last?.input === input && last.output === output) {
       records[file] = last;
       continue;
@@ -57,6 +68,7 @@ async function prepare() {
     const original = readFileSync(source);
     const image = sharp(original);
     const { width, height, orientation } = await image.metadata();
+
     const prepared =
       Math.max(width, height) <= maxSide && (!orientation || orientation === 1)
         ? original
@@ -71,20 +83,25 @@ async function prepare() {
 
     const current = output && hash(readFileSync(target));
     const digest = hash(prepared);
+
     if (current !== digest) {
       if (current && current !== last?.digest && current !== hash(original)) {
         throw new Error(
           'Photo already exists with different content: ' + target,
         );
       }
+
       save(target, prepared);
       changed++;
     }
+
     records[file] = { input, output: stamp(target), digest };
   }
+
   if (JSON.stringify(previous) !== JSON.stringify(records)) {
     save(cache, JSON.stringify(records, null, 2));
   }
+
   console.log('Photos updated:', changed);
 }
 
