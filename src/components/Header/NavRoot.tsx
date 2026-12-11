@@ -5,7 +5,7 @@ import type {
   NavigationMenuLinkProps,
   NavigationMenuTriggerProps,
 } from '@radix-ui/react-navigation-menu';
-import { IconChevronDown } from '@tabler/icons-react';
+import IconChevronDown from '@tabler/icons-react/icons/IconChevronDown';
 
 import cx from '@/utils/cx';
 

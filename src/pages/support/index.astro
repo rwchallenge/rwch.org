@@ -32,7 +32,7 @@ import '@/styles/support.css';
       <div class="mt-6 md:mt-8">
         <Container>
           <div>
-            <SupportToggle product={'/'} client:load />
+            <SupportToggle product={'/'} />
 
             <div class="mt-16 md:mt-20">
               <SupportRwCard />
@@ -47,7 +47,7 @@ import '@/styles/support.css';
                     FAQ
                   </PageHeaderTitle>
                   <div class="mt-10">
-                    <SupportRwFaq client:load />
+                    <SupportRwFaq client:visible />
                   </div>
                 </Container>
               </div>

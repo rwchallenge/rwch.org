@@ -2,7 +2,7 @@ import * as React from 'react';
 
 import cx from '@/utils/cx';
 import * as Accordion from '@radix-ui/react-accordion';
-import { IconPlus } from '@tabler/icons-react';
+import IconPlus from '@tabler/icons-react/icons/IconPlus';
 
 const AccordionItem = React.forwardRef(
   (
