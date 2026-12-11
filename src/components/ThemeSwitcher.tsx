@@ -10,6 +10,7 @@ const ThemeToggle: FC = () => {
 
   useEffect(() => {
     const themeLs = localStorage.getItem('theme');
+
     if (themeLs) {
       setTheme(themeLs);
     }

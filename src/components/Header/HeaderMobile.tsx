@@ -12,6 +12,7 @@ export default function HeaderMobile({ className, ...props }: IAppHeader) {
   const [showMenu, setShowMenu] = useState(false);
 
   const trigger = useRef<HTMLButtonElement>(null);
+
   return (
     <header
       onKeyDown={(e) => {

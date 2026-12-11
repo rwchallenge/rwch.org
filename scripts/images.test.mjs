@@ -1,6 +1,7 @@
 import process from 'node:process';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+
 import {
   mkdirSync,
   mkdtempSync,
@@ -9,6 +10,7 @@ import {
   statSync,
   writeFileSync,
 } from 'node:fs';
+
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -20,18 +22,22 @@ const script = fileURLToPath(new URL('./images.mjs', import.meta.url));
 test('import is optional, incremental and protects local edits', async (t) => {
   const cwd = mkdtempSync(join(tmpdir(), 'rwch-images-'));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));
+
   const run = () =>
     spawnSync(process.execPath, [script], { cwd, encoding: 'utf8' });
+
   assert.equal(run().status, 0);
   const source = join(cwd, 'originals/teams/photo.jpg');
   const target = join(cwd, 'src/content/teams/photo.jpg');
   mkdirSync(join(cwd, 'originals/teams'), { recursive: true });
+
   const original = await sharp({
     create: { width: 2400, height: 1200, channels: 3, background: 'red' },
   })
     .withMetadata({ orientation: 6 })
     .jpeg()
     .toBuffer();
+
   writeFileSync(source, original);
   assert.equal(run().status, 0);
   assert.deepEqual(readFileSync(source), original);

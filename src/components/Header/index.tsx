@@ -12,6 +12,7 @@ export default function Header({
   ...props
 }: HTMLProps<HTMLElement>) {
   const [fix, setFix] = useState(false);
+
   useEffect(() => {
     const update = () => setFix(window.scrollY > 10);
     update();
