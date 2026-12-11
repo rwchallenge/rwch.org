@@ -6,4 +6,4 @@ and Status: Completed, then move to `archive/YYYY-MM-DD-<task-name>.md` and upda
 
 | Area | Branch | Plan | Status |
 | --- | --- | --- | --- |
-| Site | codex/astro-modernization | [Astro modernization](active/astro-modernization.md) | Active |
+| Site | codex/astro-modernization | [Astro modernization](archive/2026-12-12-astro-modernization.md) | Completed |
