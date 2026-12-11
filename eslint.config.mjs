@@ -2,6 +2,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 import js from '@eslint/js';
+import stylistic from '@stylistic/eslint-plugin';
 import ts from 'typescript-eslint';
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
 import eslintPluginAstro from 'eslint-plugin-astro';
@@ -10,6 +11,7 @@ import { defineConfig } from 'eslint/config';
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
+const multilineStatement = { selector: '*', lineMode: 'multiline' };
 
 export default defineConfig(
   js.configs.recommended,
@@ -63,6 +65,20 @@ export default defineConfig(
     files: ['src/env.d.ts'],
     rules: {
       '@typescript-eslint/triple-slash-reference': 'off',
+    },
+  },
+  // Keep this after Prettier's preset, which disables curly.
+  {
+    name: 'app/statement-style',
+    files: ['**/*.{ts,tsx,astro,mjs,js}'],
+    plugins: { '@stylistic': stylistic },
+    rules: {
+      curly: ['error', 'all'],
+      '@stylistic/padding-line-between-statements': [
+        'error',
+        { blankLine: 'always', prev: '*', next: multilineStatement },
+        { blankLine: 'always', prev: multilineStatement, next: '*' },
+      ],
     },
   },
 );
