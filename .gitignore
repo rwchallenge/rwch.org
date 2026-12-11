@@ -21,3 +21,7 @@ pnpm-debug.log*
 .DS_Store
 
 public/yandex*.html
+
+# Local photo archive and importer cache
+/originals/
+/.image-cache/
