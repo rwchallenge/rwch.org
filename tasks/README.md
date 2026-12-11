@@ -1,0 +1,9 @@
+# Task plans
+
+Keep English plans in `active/<task-name>.md`. Update checklists as work progresses.
+Record decisions, checks, risks and results. Once every check passes, add a Summary
+and Status: Completed, then move to `archive/YYYY-MM-DD-<task-name>.md` and update this index.
+
+| Area | Branch | Plan | Status |
+| --- | --- | --- | --- |
+| Site | codex/astro-modernization | [Astro modernization](active/astro-modernization.md) | Active |
