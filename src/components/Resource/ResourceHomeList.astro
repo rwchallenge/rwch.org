@@ -26,11 +26,11 @@ const resources = await getCollection('resources');
     </SectionHeader>
 
     <div class="mt-10 grid gap-4 text-left md:mt-20 md:grid-cols-6 md:gap-6">
-      {
-        resources
-          .sort((a, b) => a.data.sort - b.data.sort)
-          .map((resource) => <ResourceHomeCard resource={resource} />)
-      }
+      {resources
+        .sort((a, b) => a.data.sort - b.data.sort)
+        .map((resource) => (
+          <ResourceHomeCard resource={resource} />
+        ))}
     </div>
   </Container>
 </section>

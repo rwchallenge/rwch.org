@@ -6,25 +6,34 @@ import ts from 'typescript-eslint';
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
 import eslintPluginAstro from 'eslint-plugin-astro';
 
-import typescriptPlugin from '@typescript-eslint/eslint-plugin';
+import { defineConfig } from 'eslint/config';
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
-export default ts.config(
+export default defineConfig(
   js.configs.recommended,
   eslintPluginPrettierRecommended,
   ...ts.configs.strict,
   ...eslintPluginAstro.configs.recommended,
   {
     name: 'Ignore patterns',
-    ignores: ['.astro', '.github', '.vscode', 'dist', 'node_modules', 'public'],
+    ignores: [
+      '.astro',
+      '.github',
+      '.vscode',
+      'dist',
+      'node_modules',
+      'public',
+      'originals',
+      '.image-cache',
+    ],
   },
   {
     name: 'Application rules (Astro)',
     files: ['**/*.astro'],
     plugins: {
-      '@typescript-eslint': typescriptPlugin,
+      '@typescript-eslint': ts.plugin,
     },
   },
   {
@@ -38,7 +47,7 @@ export default ts.config(
       },
     },
     plugins: {
-      '@typescript-eslint': typescriptPlugin,
+      '@typescript-eslint': ts.plugin,
     },
     rules: {
       '@typescript-eslint/no-empty-object-type': [

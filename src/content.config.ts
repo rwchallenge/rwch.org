@@ -1,7 +1,9 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const actionsCollection = defineCollection({
-  type: 'data',
+  loader: glob({ base: './src/content/actions', pattern: '*.json' }),
   schema: ({ image }) =>
     z.array(
       z.object({
@@ -16,7 +18,7 @@ const actionsCollection = defineCollection({
             content: z.array(z.string()),
           })
           .optional(),
-        url: z.string().url().optional(),
+        url: z.url().optional(),
         category: z.string().optional(),
         status: z.string().optional(),
         begin: z
@@ -30,7 +32,7 @@ const actionsCollection = defineCollection({
         place: z
           .object({
             name: z.string(),
-            url: z.string().url(),
+            url: z.url(),
             address: z.string(),
           })
           .optional(),
@@ -50,7 +52,7 @@ const actionsCollection = defineCollection({
 });
 
 const teamsCollection = defineCollection({
-  type: 'content',
+  loader: glob({ base: './src/content/teams', pattern: '*.md' }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),
@@ -64,7 +66,7 @@ const teamsCollection = defineCollection({
 });
 
 const resourcesCollection = defineCollection({
-  type: 'content',
+  loader: glob({ base: './src/content/resources', pattern: '*.md' }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
@@ -75,13 +77,13 @@ const resourcesCollection = defineCollection({
 });
 
 const investorsCollection = defineCollection({
-  type: 'data',
+  loader: glob({ base: './src/content/investors', pattern: '*.json' }),
   schema: ({ image }) =>
     z.object({
       id: z.number(),
       name: z.string(),
       title: z.string().optional(),
-      url: z.string().url().optional(),
+      url: z.url().optional(),
       image: image(),
     }),
 });
