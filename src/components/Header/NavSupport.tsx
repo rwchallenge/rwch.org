@@ -1,10 +1,8 @@
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
-import {
-  IconUserPlus,
-  IconPigMoney,
-  IconMail,
-  IconListCheck,
-} from '@tabler/icons-react';
+import IconUserPlus from '@tabler/icons-react/icons/IconUserPlus';
+import IconPigMoney from '@tabler/icons-react/icons/IconPigMoney';
+import IconMail from '@tabler/icons-react/icons/IconMail';
+import IconListCheck from '@tabler/icons-react/icons/IconListCheck';
 
 import {
   ListItem,

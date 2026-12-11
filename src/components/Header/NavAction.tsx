@@ -1,5 +1,5 @@
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
-import { IconCalendar } from '@tabler/icons-react';
+import IconCalendar from '@tabler/icons-react/icons/IconCalendar';
 
 import {
   ListItem,
