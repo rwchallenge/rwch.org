@@ -20,6 +20,12 @@ Set both values for deployments and verify the payment recipient before publishi
 | `npm run verify` | Check built pages, images, sitemap and canonical URLs |
 | `npm run preview` | Serve the built site locally |
 
+## Code style
+
+Follow the [brace and blank line rules](AGENTS.md#coding-style).
+Run `npm run lint:all` to check the same files as GitHub Actions.
+For a targeted fix, run `npm exec -- eslint --fix path/to/file.ts`.
+
 ## Photos
 
 Keep a separate backup of your camera files. The local originals folder and
