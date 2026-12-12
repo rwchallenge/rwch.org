@@ -7,9 +7,9 @@ const resources = await getCollection('resources');
 ---
 
 <Container className="max-w-screen-md space-y-6 text-left">
-  {
-    resources
-      .sort((a, b) => a.data.sort - b.data.sort)
-      .map((resource) => <ResourceCard resource={resource} />)
-  }
+  {resources
+    .sort((a, b) => a.data.sort - b.data.sort)
+    .map((resource) => (
+      <ResourceCard resource={resource} />
+    ))}
 </Container>

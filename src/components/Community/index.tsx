@@ -1,10 +1,12 @@
 import Bg from '@/components/Bg';
 import Container from '@/components/Container';
+
 import {
   SectionHeader,
   SectionHeaderSummary,
   SectionHeaderTitle,
 } from '@/components/SectionHeader';
+
 import Icon, { ICON_NAMES } from '@/components/Icon';
 
 import {

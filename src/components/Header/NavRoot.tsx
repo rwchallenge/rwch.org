@@ -1,11 +1,13 @@
 import React, { type PropsWithChildren } from 'react';
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
+
 import type {
   NavigationMenuContentProps,
   NavigationMenuLinkProps,
   NavigationMenuTriggerProps,
 } from '@radix-ui/react-navigation-menu';
-import { IconChevronDown } from '@tabler/icons-react';
+
+import IconChevronDown from '@tabler/icons-react/icons/IconChevronDown';
 
 import cx from '@/utils/cx';
 

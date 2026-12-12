@@ -1,4 +1,4 @@
-import { type HTMLProps, useState } from 'react';
+import { type HTMLProps, useRef, useState } from 'react';
 
 import cx from '@/utils/cx';
 import Container from '@/components/Container';
@@ -11,8 +11,16 @@ export interface IAppHeader extends HTMLProps<HTMLHeadElement> {}
 export default function HeaderMobile({ className, ...props }: IAppHeader) {
   const [showMenu, setShowMenu] = useState(false);
 
+  const trigger = useRef<HTMLButtonElement>(null);
+
   return (
     <header
+      onKeyDown={(e) => {
+        if (showMenu && e.key === 'Escape') {
+          setShowMenu(false);
+          trigger.current?.focus();
+        }
+      }}
       className={cx(
         'fixed inset-x-0 top-0 z-50 py-4 md:hidden',
         'border-b border-b-white/5 bg-zinc-950',
@@ -23,12 +31,16 @@ export default function HeaderMobile({ className, ...props }: IAppHeader) {
       <Container>
         <div className="flex items-center justify-between">
           <div className="flex">
-            <a href="/" data-astro-prefetch>
+            <a href="/" aria-label="RWChallenge — главная" data-astro-prefetch>
               <Logo height={30} />
             </a>
           </div>
 
           <button
+            ref={trigger}
+            aria-controls="mobile-nav"
+            aria-expanded={showMenu}
+            aria-label={showMenu ? 'Закрыть меню' : 'Открыть меню'}
             type="button"
             className="flex items-center justify-center p-2 opacity-60"
             onClick={() => setShowMenu((prev) => !prev)}
@@ -48,7 +60,7 @@ export default function HeaderMobile({ className, ...props }: IAppHeader) {
             )}
           </button>
 
-          <NavMobile hidden={showMenu} />
+          <NavMobile open={showMenu} />
         </div>
       </Container>
     </header>

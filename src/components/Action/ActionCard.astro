@@ -17,44 +17,38 @@ const {
 >
   <h5 class="font-display flex items-center gap-2 text-xl font-medium">
     {title}
-    {
-      href && (
-        <span
-          class:list={[
-            'inline-flex translate-y-1/4 items-center opacity-0 transition',
-            'group-hover/source-box:translate-y-0 group-hover/source-box:opacity-100',
-            (category as string).indexOf('Football') === 0 && 'text-blue-400',
-            category === 'Volleyball' && 'text-yellow-400',
-            category === 'RWAction' && 'text-red-300',
-          ]}
-        />
-      )
-    }
+    {href && (
+      <span
+        class:list={[
+          'inline-flex translate-y-1/4 items-center opacity-0 transition',
+          'group-hover/source-box:translate-y-0 group-hover/source-box:opacity-100',
+          (category as string).indexOf('Football') === 0 && 'text-blue-400',
+          category === 'Volleyball' && 'text-yellow-400',
+          category === 'RWAction' && 'text-red-300',
+        ]}
+      />
+    )}
   </h5>
 
-  <p class="mt-1 grow opacity-40">
-    {description}
-  </p>
+  <p class="mt-1 grow opacity-40">{description}</p>
 
-  {
-    end === undefined ||
-    end === '' ||
-    new Date(end).getFullYear() === new Date().getFullYear() ? (
-      <div
-        class:list={[
-          'mt-3 -mb-1 inline-flex items-center gap-2 self-start rounded-full px-2 py-1 text-sm opacity-80',
-          status === 'Active' && 'bg-emerald-300/10 text-emerald-400',
-          status === 'Target' && 'bg-pink-300/10 text-pink-400',
-          status === 'Archive' && 'bg-gray-300/10 text-gray-400',
-        ]}
-      >
-        <span class="inline-flex h-3 w-3 rounded-full bg-current" />
-        {statusVal}
-      </div>
-    ) : (
-      <Fragment />
-    )
-  }
+  {end === undefined ||
+  end === '' ||
+  new Date(end).getFullYear() === new Date().getFullYear() ? (
+    <div
+      class:list={[
+        'mt-3 -mb-1 inline-flex items-center gap-2 self-start rounded-full px-2 py-1 text-sm opacity-80',
+        status === 'Active' && 'bg-emerald-300/10 text-emerald-400',
+        status === 'Target' && 'bg-pink-300/10 text-pink-400',
+        status === 'Archive' && 'bg-gray-300/10 text-gray-400',
+      ]}
+    >
+      <span class="inline-flex h-3 w-3 rounded-full bg-current" />
+      {statusVal}
+    </div>
+  ) : (
+    <Fragment />
+  )}
 
   <div
     class:list={[

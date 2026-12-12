@@ -3,13 +3,14 @@ import type { HTMLProps, ReactNode } from 'react';
 import cx from '@/utils/cx';
 import Button from '@/components/Button';
 
-export default function NavMobile({ hidden }: HTMLProps<HTMLDivElement>) {
+export default function NavMobile({ open }: { open: boolean }) {
   return (
     <nav
+      id="mobile-nav"
       className={cx(
         'absolute inset-x-0 top-full z-10 mt-px flex-col p-6',
         'bg-zinc-950 shadow-2xl',
-        hidden ? 'flex' : 'hidden',
+        open ? 'flex' : 'hidden',
       )}
     >
       {/* items */}

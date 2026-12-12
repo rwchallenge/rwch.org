@@ -1,7 +1,6 @@
 {
   "extends": "astro/tsconfigs/strict",
   "compilerOptions": {
-    "baseUrl": ".",
     "strictNullChecks": true,
     "allowSyntheticDefaultImports": true,
     "jsx": "react-jsx",
@@ -20,9 +19,9 @@
   },
   "include": [
     ".astro/types.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    "**/*.astro"
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/**/*.astro"
   ],
   "exclude": [
     "node_modules",

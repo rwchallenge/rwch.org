@@ -1,5 +1,6 @@
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
-import { IconPlayFootball, IconPlayVolleyball } from '@tabler/icons-react';
+import IconPlayFootball from '@tabler/icons-react/icons/IconPlayFootball';
+import IconPlayVolleyball from '@tabler/icons-react/icons/IconPlayVolleyball';
 
 import {
   ListItem,

@@ -8,7 +8,9 @@ export enum Category {
   Volleyball = 'Волейбол',
   RWAction = 'RW активность',
 }
+
 export type CategoryKey = keyof typeof Category;
+
 export const CategoryMap = Object.keys(Category).map((view) => ({
   key: view,
   value: Category[view as CategoryKey],
@@ -19,7 +21,9 @@ export enum Status {
   Target = 'планируется',
   Archive = 'завершена',
 }
+
 export type StatusKey = keyof typeof Status;
+
 export const StatusMap = Object.keys(Status).map((view) => ({
   key: view,
   value: Status[view as StatusKey],

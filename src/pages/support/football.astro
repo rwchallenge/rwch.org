@@ -4,6 +4,7 @@ import Bg from '@/components/Bg';
 import Container from '@/components/Container';
 import PageHeaderDesc from '@/components/PageHeaderDesc';
 import PageHeaderTitle from '@/components/PageHeaderTitle';
+
 import {
   SupportToggle,
   SupportEnterprise,
@@ -34,7 +35,7 @@ import '@/styles/support.css';
       <div class="mt-6 md:mt-8">
         <Container>
           <div>
-            <SupportToggle product={'/football'} client:load />
+            <SupportToggle product={'/football'} />
 
             <div class="mt-16 md:mt-20">
               <SupportFootballCard />
@@ -49,7 +50,7 @@ import '@/styles/support.css';
                     FAQ
                   </PageHeaderTitle>
                   <div class="mt-10">
-                    <SupportFootballFaq client:load />
+                    <SupportFootballFaq client:visible />
                   </div>
                 </Container>
               </div>

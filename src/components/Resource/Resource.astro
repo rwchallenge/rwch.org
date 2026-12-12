@@ -1,5 +1,5 @@
 ---
-import { type CollectionEntry } from 'astro:content';
+import { render, type CollectionEntry } from 'astro:content';
 
 import Bg from '@/components/Bg';
 import Container from '@/components/Container';
@@ -11,23 +11,21 @@ interface Props {
 }
 
 const { resource } = Astro.props;
-const { Content } = await resource.render();
+const { Content } = await render(resource);
 ---
 
 <main class="relative z-0">
-  {resource.slug === 'people' && <Bg className="bg-red-500" />}
-  {resource.slug === 'equipment' && <Bg className="bg-blue-500" />}
-  {resource.slug === 'places' && <Bg className="bg-orange-500" />}
-  {resource.slug === 'finance' && <Bg className="bg-purple-500" />}
+  {resource.id === 'people' && <Bg className="bg-red-500" />}
+  {resource.id === 'equipment' && <Bg className="bg-blue-500" />}
+  {resource.id === 'places' && <Bg className="bg-orange-500" />}
+  {resource.id === 'finance' && <Bg className="bg-purple-500" />}
 
   <article>
     {/* Header */}
     <header class="py-20 text-center">
       <Container className="max-w-5xl">
         {/* title */}
-        <h1
-          class="font-display leading-title! mx-4 mt-2 text-4xl font-bold md:text-6xl"
-        >
+        <h1 class="font-display leading-title! mx-4 mt-2 text-4xl font-bold md:text-6xl">
           {resource.data.title}
         </h1>
 
@@ -40,13 +38,11 @@ const { Content } = await resource.render();
 
         {/* skills */}
         <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
-          {
-            resource.data?.skills?.map((skill: string) => (
-              <span class="rounded-sm bg-white/3 px-3 py-1 text-zinc-400">
-                {skill}
-              </span>
-            ))
-          }
+          {resource.data?.skills?.map((skill: string) => (
+            <span class="rounded-sm bg-white/3 px-3 py-1 text-zinc-400">
+              {skill}
+            </span>
+          ))}
         </div>
 
         <Button

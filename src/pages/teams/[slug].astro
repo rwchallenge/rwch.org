@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
   const paths = teams.map((team) => ({
     params: {
-      slug: team.slug,
+      slug: team.id,
     },
     props: { team },
   }));
@@ -22,6 +22,6 @@ export async function getStaticPaths() {
 }
 ---
 
-<BaseLayout title={team.data.title}>
+<BaseLayout title={team.data.title} description={team.data.description}>
   <Team team={team} />
 </BaseLayout>

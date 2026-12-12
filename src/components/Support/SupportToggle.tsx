@@ -1,11 +1,8 @@
 import cx from '@/utils/cx';
-import { motion } from 'framer-motion';
 
-import {
-  IconBallFootball,
-  IconBallVolleyball,
-  IconStar,
-} from '@tabler/icons-react';
+import IconBallFootball from '@tabler/icons-react/icons/IconBallFootball';
+import IconBallVolleyball from '@tabler/icons-react/icons/IconBallVolleyball';
+import IconStar from '@tabler/icons-react/icons/IconStar';
 
 export default function ProductToggle({ product }: { product: string }) {
   return (
@@ -21,6 +18,7 @@ export default function ProductToggle({ product }: { product: string }) {
           return (
             <a
               key={key}
+              aria-current={isActive ? 'page' : undefined}
               href={`/support${key === '/' ? '' : key}`}
               className={cx(
                 'relative flex cursor-pointer items-center gap-1 select-none',
@@ -31,12 +29,9 @@ export default function ProductToggle({ product }: { product: string }) {
               data-astro-prefetch
             >
               {isActive && (
-                <motion.span
-                  layoutId="bg"
+                <span
+                  aria-hidden="true"
                   className="absolute top-0 left-0 -z-10 h-full w-full rounded-lg bg-white drop-shadow-2xl"
-                  transition={{
-                    duration: 0.2,
-                  }}
                 />
               )}
               <>

@@ -1,10 +1,8 @@
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
-import {
-  IconCategory2,
-  IconUsersGroup,
-  IconMapPin,
-  IconCreditCard,
-} from '@tabler/icons-react';
+import IconCategory2 from '@tabler/icons-react/icons/IconCategory2';
+import IconUsersGroup from '@tabler/icons-react/icons/IconUsersGroup';
+import IconMapPin from '@tabler/icons-react/icons/IconMapPin';
+import IconCreditCard from '@tabler/icons-react/icons/IconCreditCard';
 
 import {
   ListItem,

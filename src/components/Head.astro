@@ -1,6 +1,6 @@
 ---
 interface Props {
-  title: string;
+  title?: string;
   description: string;
   keywords: string;
   image?: string;
@@ -9,21 +9,19 @@ interface Props {
 }
 
 const { title, description, keywords, image, canonicalUrl, type } = Astro.props;
+
+const pageTitle = title
+  ? title + ' | RWChallenge'
+  : 'RWChallenge: Real World Challenge';
 ---
 
-<title>
-  {
-    title === undefined
-      ? 'RWChallenge: Real World Challenge'
-      : `${title} | RWChallenge`
-  }
-</title>
+<title>{pageTitle}</title>
 <meta name="description" content={description} />
 <meta name="keywords" content={keywords} />
 <link rel="canonical" href={canonicalUrl} />
 
-<meta property="og:title" content={title} />
+<meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonicalUrl} />
-<meta property="og:image" content={image} />
+{image && <meta property="og:image" content={image} />}
 <meta property="og:type" content={type} />

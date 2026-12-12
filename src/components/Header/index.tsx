@@ -1,5 +1,4 @@
-import { type HTMLProps, useState } from 'react';
-import { useMotionValueEvent, useScroll } from 'framer-motion';
+import { type HTMLProps, useEffect, useState } from 'react';
 
 import cx from '@/utils/cx';
 import Button from '@/components/Button';
@@ -13,15 +12,13 @@ export default function Header({
   ...props
 }: HTMLProps<HTMLElement>) {
   const [fix, setFix] = useState(false);
-  const { scrollY } = useScroll();
 
-  useMotionValueEvent(scrollY, 'change', (latest) => {
-    if (latest > 10) {
-      setFix(true);
-    } else {
-      setFix(false);
-    }
-  });
+  useEffect(() => {
+    const update = () => setFix(window.scrollY > 10);
+    update();
+    window.addEventListener('scroll', update);
+    return () => window.removeEventListener('scroll', update);
+  }, []);
 
   return (
     <header
@@ -38,7 +35,7 @@ export default function Header({
           )}
         >
           <div className="flex">
-            <a href="/" data-astro-prefetch>
+            <a href="/" aria-label="RWChallenge — главная" data-astro-prefetch>
               <Logo />
             </a>
           </div>

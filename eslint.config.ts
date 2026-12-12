@@ -1,30 +1,36 @@
-import path from 'path';
-import { fileURLToPath } from 'url';
-
 import js from '@eslint/js';
+import stylistic from '@stylistic/eslint-plugin';
 import ts from 'typescript-eslint';
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
 import eslintPluginAstro from 'eslint-plugin-astro';
 
-import typescriptPlugin from '@typescript-eslint/eslint-plugin';
+import { defineConfig } from 'eslint/config';
 
-const filename = fileURLToPath(import.meta.url);
-const dirname = path.dirname(filename);
+const multilineStatement = { selector: '*', lineMode: 'multiline' } as const;
 
-export default ts.config(
+export default defineConfig(
   js.configs.recommended,
   eslintPluginPrettierRecommended,
   ...ts.configs.strict,
   ...eslintPluginAstro.configs.recommended,
   {
     name: 'Ignore patterns',
-    ignores: ['.astro', '.github', '.vscode', 'dist', 'node_modules', 'public'],
+    ignores: [
+      '.astro',
+      '.github',
+      '.vscode',
+      'dist',
+      'node_modules',
+      'public',
+      'originals',
+      '.image-cache',
+    ],
   },
   {
     name: 'Application rules (Astro)',
     files: ['**/*.astro'],
     plugins: {
-      '@typescript-eslint': typescriptPlugin,
+      '@typescript-eslint': ts.plugin,
     },
   },
   {
@@ -33,12 +39,12 @@ export default ts.config(
     languageOptions: {
       parser: ts.parser,
       parserOptions: {
-        project: './tsconfig.json',
-        tsconfigRootDir: dirname,
+        project: ['./tsconfig.json', './tsconfig.node.json'],
+        tsconfigRootDir: import.meta.dirname,
       },
     },
     plugins: {
-      '@typescript-eslint': typescriptPlugin,
+      '@typescript-eslint': ts.plugin,
     },
     rules: {
       '@typescript-eslint/no-empty-object-type': [
@@ -54,6 +60,20 @@ export default ts.config(
     files: ['src/env.d.ts'],
     rules: {
       '@typescript-eslint/triple-slash-reference': 'off',
+    },
+  },
+  // Keep this after Prettier's preset, which disables curly.
+  {
+    name: 'app/statement-style',
+    files: ['**/*.{ts,tsx,astro,js}'],
+    plugins: { '@stylistic': stylistic },
+    rules: {
+      curly: ['error', 'all'],
+      '@stylistic/padding-line-between-statements': [
+        'error',
+        { blankLine: 'always', prev: '*', next: multilineStatement },
+        { blankLine: 'always', prev: multilineStatement, next: '*' },
+      ],
     },
   },
 );
