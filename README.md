@@ -4,7 +4,9 @@ Real World Challenge website [rwch.org](https://rwch.org).
 
 ## Development
 
-Use Node.js 24 LTS and npm. Run `npm ci` from the repository root.
+Use Node.js 26 LTS and npm. Local development and GitHub Actions share the
+exact version in [`.node-version`](.node-version). With fnm, run `fnm install`
+and `fnm use` from the repository root. Run `npm ci` after switching versions.
 Copy `.env.example` to `.env` for local payment and analytics configuration.
 These public values are embedded in the site. Never put secrets in them.
 A clean clone can build without either file or a photo archive.
