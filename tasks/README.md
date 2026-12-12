@@ -6,5 +6,6 @@ and Status: Completed, then move to `archive/YYYY-MM-DD-<task-name>.md` and upda
 
 | Area | Branch | Plan | Status |
 | --- | --- | --- | --- |
+| Tooling | codex/astro-modernization | [TypeScript tooling migration](active/typescript-tooling-migration.md) | Active |
 | Style | codex/astro-modernization | [ESLint statement style](archive/2026-12-12-eslint-style-rollout.md) | Completed |
 | Site | codex/astro-modernization | [Astro modernization](archive/2026-12-12-astro-modernization.md) | Completed |
