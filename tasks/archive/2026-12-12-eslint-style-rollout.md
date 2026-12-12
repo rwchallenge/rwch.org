@@ -5,7 +5,7 @@ Status: Completed
 Apply the two readability rules from the YRD rollout to maintained scripts on
 codex/astro-modernization. Keep JSX, Astro markup, generated files and imports intact.
 
-- [x] Baseline at 06a98a6 with Node 24.22.1, ESLint 10.17.0 and Prettier 3.10.2. No issues.
+- [x] Baseline at 0a11777 with Node 24.22.1, ESLint 10.17.0 and Prettier 3.10.2. No issues.
 - [x] Check effective rules and compare linted files before and after activation.
 - [x] Preview only the two targeted fixes, format and verify repeatability.
 - [x] Isolate mechanical edits and document local and GitHub checks.
@@ -16,7 +16,7 @@ codex/astro-modernization. Keep JSX, Astro markup, generated files and imports i
 - ESLint Stylistic 6.1.0 and curly are enabled after the Prettier preset.
   Effective configs covered the same 89 tracked TS, TSX, Astro and MJS files.
 - Fixed 5 curly and 50 padding errors in 19 files. Mechanical commit
-  68b53c29bdf6c641fd8c643e2e8560c1982b5430 is listed in .git-blame-ignore-revs.
+  e7543521c2d2882d69e3dec30d8d4fc2f89864fb is listed in .git-blame-ignore-revs.
 - Checked early exits, loops, else-if, switch clauses, Astro frontmatter
   and adjacent one-line statements. Interface method signatures are supported,
   ordinary property signatures are outside the statement rule.

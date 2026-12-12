@@ -39,6 +39,10 @@ For a targeted fix, run `npm exec -- eslint --fix path/to/file.ts`.
 
 ## Photos
 
+Run `npm run check:photos` after staging photos. CI checks tracked JPEGs for a
+maximum long edge of 2048 px and a file size of at most 3 MiB. It also rejects
+tracked files under `originals/` and `.image-cache/`.
+
 Keep a separate backup of your camera files. The local originals folder and
 .image-cache are ignored by Git. Do not rely on them as a permanent backup.
 Keep originals outside public and src. Use the same relative path under originals

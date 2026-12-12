@@ -20,6 +20,7 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci
+      - run: npm run check:photos
       - run: npm run lint:all
       - run: npm test
       - uses: actions/cache@v6

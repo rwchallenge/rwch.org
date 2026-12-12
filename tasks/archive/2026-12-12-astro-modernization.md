@@ -2,7 +2,7 @@
 
 Status: Completed
 Branch: codex/astro-modernization
-Baseline: 47510fa
+Baseline: b0d21fb
 
 ## Intent and acceptance criteria
 
@@ -43,7 +43,7 @@ Baseline on Windows, Node 24.21.0. npm run build 78.96 s cold and 69.75 s warm (
 
 ## Summary
 
-Delivered on codex/astro-modernization in commits 160d56b through 49372af.
+Delivered on codex/astro-modernization in commits 040953b through 9dabd80.
 [Draft PR #1](https://github.com/rwchallenge/rwch.org/pull/1) remains unmerged.
 [Push checks](https://github.com/rwchallenge/rwch.org/actions/runs/48895903347)
 and [pull request checks](https://github.com/rwchallenge/rwch.org/actions/runs/48896041673)

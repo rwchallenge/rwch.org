@@ -2,7 +2,7 @@
 
 Status: Completed
 Branch: codex/astro-modernization
-Baseline: fbe5b67
+Baseline: 539cb71
 
 ## Intent and acceptance criteria
 
@@ -38,7 +38,7 @@ and per-page image counts matched the baseline. The build reused 315 transforms.
 
 ## Summary
 
-Plan ab45aa5 and implementation 7c825e9 are in [PR #1](https://github.com/rwchallenge/rwch.org/pull/1).
+Plan dd09f8b and implementation 2c911b0 are in [PR #1](https://github.com/rwchallenge/rwch.org/pull/1).
 The three root configs and three scripts now use TypeScript. Node runs the
 scripts directly. The build runs `npm run check:tooling` before Astro checks
 the application. No tracked MJS files remain. The local photo importer
