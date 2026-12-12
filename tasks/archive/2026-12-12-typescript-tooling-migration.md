@@ -1,6 +1,6 @@
 # TypeScript tooling migration — V1
 
-Status: Active
+Status: Completed
 Branch: codex/astro-modernization
 Baseline: fbe5b67
 
@@ -21,7 +21,7 @@ Check both projects during builds. Update workflow cache keys and contributor do
 - [x] Record baseline files and output. Confirm the runtime and loader requirements.
 - [x] Migrate the three configs and three scripts. Update package scripts and CI.
 - [x] Verify type coverage, formatting, lint, import tests and generated pages locally.
-- [ ] Update PR #1 and check a clean Linux install and build in GitHub Actions.
+- [x] Update PR #1 and check a clean Linux install and build in GitHub Actions.
 
 ## Risks
 
@@ -35,3 +35,13 @@ Local checks on Node 26.15.0 passed. tsc --showConfig lists all six files.
 Prettier discovered prettier.config.ts. Both ESLint rules cover 89 files.
 The importer test, npm run build and npm run verify passed. All 85 HTML paths
 and per-page image counts matched the baseline. The build reused 315 transforms.
+
+## Summary
+
+Plan ab45aa5 and implementation 7c825e9 are in [PR #1](https://github.com/rwchallenge/rwch.org/pull/1).
+The three root configs and three scripts now use TypeScript. Node runs the
+scripts directly. The build runs `npm run check:tooling` before Astro checks
+the application. No tracked MJS files remain. The local photo importer
+reported zero updates. Both the [push](https://github.com/rwchallenge/rwch.org/actions/runs/48904511272)
+and [pull request](https://github.com/rwchallenge/rwch.org/actions/runs/48904521782)
+workflows passed after a clean install on Linux without the photo archive.
