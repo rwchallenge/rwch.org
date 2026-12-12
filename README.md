@@ -17,10 +17,19 @@ Set both values for deployments and verify the payment recipient before publishi
 | `npm run dev` or `npm start` | Import new photos and serve http://localhost:3000 |
 | `npm run images` | Import JPEGs manually, including while dev is running |
 | `npm run lint:all` | Check source and scripts |
+| `npm run check:tooling` | Type-check Node scripts and configuration files without emitting JavaScript |
+| `npm run check` | Check tooling and the Astro site |
 | `npm test` | Exercise photo imports in a temporary directory |
 | `npm run build` | Import, check types and build dist |
 | `npm run verify` | Check built pages, images, sitemap and canonical URLs |
 | `npm run preview` | Serve the built site locally |
+
+## TypeScript tooling
+
+Node.js runs the scripts in `scripts/` directly. Use erasable TypeScript syntax
+and explicit `.ts` extensions for local imports. The build checks these files
+and the root configuration files against `tsconfig.node.json`. Astro uses
+`tsconfig.json` for the site. ESLint loads its TypeScript configuration via `jiti`.
 
 ## Code style
 

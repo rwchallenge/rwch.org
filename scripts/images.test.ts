@@ -17,7 +17,7 @@ import test from 'node:test';
 import { URL, fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const script = fileURLToPath(new URL('./images.mjs', import.meta.url));
+const script = fileURLToPath(new URL('./images.ts', import.meta.url));
 
 test('import is optional, incremental and protects local edits', async (t) => {
   const cwd = mkdtempSync(join(tmpdir(), 'rwch-images-'));
