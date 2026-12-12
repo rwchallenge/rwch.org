@@ -19,34 +19,42 @@ const cache = '.image-cache/photos.json';
 const maxSide = 2048;
 const quality = 92;
 
-function stamp(path) {
+interface ImageCacheEntry {
+  input: string;
+  output: string;
+  digest: string;
+}
+
+type ImageCache = Record<string, ImageCacheEntry>;
+
+function stamp(path: string): string {
   const { size, mtimeMs, ctimeMs } = statSync(path);
   return [size, mtimeMs, ctimeMs].join(':');
 }
 
-function hash(data) {
+function hash(data: Buffer): string {
   return createHash('sha256').update(data).digest('hex');
 }
 
-function save(path, data) {
+function save(path: string, data: Buffer | string): void {
   mkdirSync(dirname(path), { recursive: true });
   const temp = path + '.' + process.pid + '.tmp';
   writeFileSync(temp, data, { flag: 'wx' });
   renameSync(temp, path);
 }
 
-async function prepare() {
+async function prepare(): Promise<void> {
   if (!existsSync(archive)) {
     return;
   }
 
-  const previous = existsSync(cache)
+  const previous: ImageCache = existsSync(cache)
     ? JSON.parse(readFileSync(cache, 'utf8'))
     : {};
 
-  const records = {};
+  const records: ImageCache = {};
   let changed = 0;
-  let sharp;
+  let sharp: typeof import('sharp').default | undefined;
 
   for (const file of globSync('**/*', { cwd: archive })) {
     if (!/\.jpe?g$/i.test(file)) {

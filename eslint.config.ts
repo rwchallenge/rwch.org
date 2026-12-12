@@ -1,6 +1,3 @@
-import path from 'path';
-import { fileURLToPath } from 'url';
-
 import js from '@eslint/js';
 import stylistic from '@stylistic/eslint-plugin';
 import ts from 'typescript-eslint';
@@ -9,9 +6,7 @@ import eslintPluginAstro from 'eslint-plugin-astro';
 
 import { defineConfig } from 'eslint/config';
 
-const filename = fileURLToPath(import.meta.url);
-const dirname = path.dirname(filename);
-const multilineStatement = { selector: '*', lineMode: 'multiline' };
+const multilineStatement = { selector: '*', lineMode: 'multiline' } as const;
 
 export default defineConfig(
   js.configs.recommended,
@@ -44,8 +39,8 @@ export default defineConfig(
     languageOptions: {
       parser: ts.parser,
       parserOptions: {
-        project: './tsconfig.json',
-        tsconfigRootDir: dirname,
+        project: ['./tsconfig.json', './tsconfig.node.json'],
+        tsconfigRootDir: import.meta.dirname,
       },
     },
     plugins: {
@@ -70,7 +65,7 @@ export default defineConfig(
   // Keep this after Prettier's preset, which disables curly.
   {
     name: 'app/statement-style',
-    files: ['**/*.{ts,tsx,astro,mjs,js}'],
+    files: ['**/*.{ts,tsx,astro,js}'],
     plugins: { '@stylistic': stylistic },
     rules: {
       curly: ['error', 'all'],

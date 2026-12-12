@@ -13,4 +13,4 @@ before committing. GitHub Actions uses the same command.
 
 Prettier controls wrapping and indentation. For a targeted fix, run
 `npm exec -- eslint --fix src/components/Carousel.tsx` with the relevant path,
-then run `npm run lint:all`. The policy lives in `eslint.config.mjs`.
+then run `npm run lint:all`. The policy lives in `eslint.config.ts`.
