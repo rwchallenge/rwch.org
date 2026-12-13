@@ -1,10 +1,10 @@
 # Shared agent context — V1.3
 
-Status: Review
+Status: Completed
 Branch: codex/shared-agent-context
 Baseline: master at 1debbd78a00dba9a0ba07fcd8d935feceddaccb1
 Owner: RWChallenge founder
-Stage: Step 14 reviewed. Awaiting owner approval at Gate 2.
+Stage: Archived after Gate 2 and initial CI. Draft PR open.
 
 ## Statement of intent
 
@@ -296,7 +296,7 @@ Obtain independent review of the collaboration workflow before block D.
   findings, dispositions, checks and limitations. Resolve actionable issues
   and rerun affected checks. Verify the item 14 recovery copy before Gate 2.
   Present the result to the owner at Gate 2.
-- [ ] **Delivery after Gate 2.** After approval, commit logically, push the branch, open an English draft PR
+- [x] **Delivery after Gate 2.** After approval, commit logically, push the branch, open an English draft PR
   against master and verify CI. Archive with a dated Summary and update the
   index and PR links once checks pass. Verify the final revision again.
 
@@ -805,8 +805,8 @@ three blockers were addressed in the plan. Implementation is still pending.
 
 ## Handoff
 
-Gate 1 approved. All pre-delivery checks complete.
-Wait for Gate 2 approval before the planned commits, push and draft PR.
+Pre-publication record for snapshot 14-final. See the [Summary](#summary)
+for the subsequent approval, commits and hosted checks.
 
 - Repository: rwchallenge/rwch.org, primary checkout. Private locator held by owner.
 - Branch: codex/shared-agent-context. Base and HEAD both equal the full baseline above.
@@ -814,5 +814,38 @@ Wait for Gate 2 approval before the planned commits, push and draft PR.
 - New: scripts/check-docs.ts, scripts/check-docs.test.ts, this plan, docs/, tasks/templates/, tasks/proposed/, CONTRIBUTING.md and .github/pull_request_template.md.
 - Snapshot: 14-final. Compare every path and SHA-256 with the private manifest before resuming.
 - Checks: see steps 12–14 above. Hosted checks pending.
-- No blocking findings from Codex, GLM or Qwen. Await the owner's Gate 2 decision.
-- No commit, push or PR before Gate 2. Merge and release require separate approval.
+- Codex approved the final changes after the GLM and Qwen reviews.
+- Merge and release require separate approval.
+
+## Summary
+
+On 2026-12-13 the owner approved Gate 2 for commits, push, an English
+draft PR, hosted checks, archival and final verification. The branch targets
+master in [draft PR #2](https://github.com/rwchallenge/rwch.org/pull/2).
+The owner has not authorized merging or deployment.
+
+The rollout adds shared project instructions, engineering and editorial
+guides, six decision records, collaboration templates, twelve proposals and
+a documentation check in CI. The validator answered all ten questions
+and verified a temporary event. The final Codex recheck confirmed all 42
+hashes and the five files changed since 14-team. No blocking findings remain.
+
+| Commit | Delivered work |
+| --- | --- |
+| 2cc8a9a | Approved plan and initial index |
+| f23222f | Guides and decision records |
+| d31abf7 | Agent instructions, collaboration workflow and task lifecycle |
+| 2c62894 | Documentation checker, tests and CI wiring |
+| a51e025 | Review decisions, validation evidence and final guidance |
+
+All 42 files at a51e025 matched snapshot 14-final. Local checks covered
+41 Markdown documents, nine tests, lint, type and photo checks, build and
+output verification. All 85 HTML paths matched the baseline. Both the
+[push run](https://github.com/rwchallenge/rwch.org/actions/runs/49063708999)
+and [PR run](https://github.com/rwchallenge/rwch.org/actions/runs/49063731452)
+passed before archival. See [PR checks](https://github.com/rwchallenge/rwch.org/pull/2/checks)
+for the archive revision.
+
+External links and operational decisions still need human review.
+The [annual navigation proposal](../proposed/annual-navigation.md)
+tracks the year rollover separately. Site content and deployment are unchanged.
