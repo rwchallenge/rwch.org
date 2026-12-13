@@ -14,6 +14,10 @@ from implementation. Historical measurements stay in the original task.
 | [005 — Coding style](005-style.md) | Formatting or lint policies change |
 | [006 — Git photo history](006-history.md) | Recovery or a history migration is proposed |
 
+Use Proposed for an open choice, Accepted for an approved decision, In use
+for observed practice (qualify reconstructed history), Completed for a dated
+one-time action and Superseded for a replaced decision.
+
 For a replacement add a new numbered record with context, decision,
 alternatives, consequences, evidence and verification. Mark it Proposed until
 the owner accepts it. Link back to the earlier record and mark that record

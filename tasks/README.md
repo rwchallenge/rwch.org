@@ -9,7 +9,7 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 | Area | Branch | Plan | Status |
 | --- | --- | --- | --- |
-| Context | codex/shared-agent-context | [Shared agent context](active/shared-agent-context.md) · [Handoff](active/shared-agent-context.md#handoff) | Active |
+| Context | codex/shared-agent-context | [Shared agent context](active/shared-agent-context.md) · [Handoff](active/shared-agent-context.md#handoff) | Review |
 
 ## Proposals
 
@@ -44,12 +44,15 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 ## Lifecycle
 
 Use English Markdown and a stable lowercase hyphenated slug. Reserve the
-`review-` prefix for temporary reports. Keep a single H1, metadata fields
+`review-` prefix for [temporary reports](#review-retention) in `active/` only.
+Keep a single H1, metadata fields
 on separate lines, H2 sections and one verifiable outcome per checkbox.
 Keep current and proposed rows sorted by slug. Sort the archive by newest
 date first. Coordinate edits to this shared index before changing a row.
 Status controls the lifecycle. Stage briefly describes the current step
 within that status. The task coordinator maintains the plan and handoff.
+For future work, name proposed scripts without an npm invocation and show
+planned paths as inline code. Link files once they exist.
 
 | Status | Location and transition |
 | --- | --- |

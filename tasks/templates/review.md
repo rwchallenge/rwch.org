@@ -17,6 +17,8 @@ Use the [retention rules](../README.md#review-retention) and
 Before reading files, state whether project instructions, memory or prior
 verdicts were already visible. Describe possible bias without quoting private
 data. Use a fresh context and ignore other reviewers' conclusions.
+Take scope and acceptance criteria from the brief. Only open plan sections
+authorized by the coordinator. Prior verdicts can bias an independent review.
 
 Confirm the target against Git and the supplied manifest. Report a mismatch
 before proceeding. Review the actual changes, including new files. Keep the
