@@ -1,7 +1,7 @@
 # Documentation map
 
-Start with the row closest to the change. The links below work during the
-rollout. Plain names in the guide column identify future files under docs/.
+Start with the row closest to the change. For collaboration use the
+[contribution guide](../CONTRIBUTING.md) and [task index](../tasks/README.md).
 
 ## Find the right source
 
@@ -18,7 +18,7 @@ rollout. Plain names in the guide column identify future files under docs/.
 | Inspect donations or analytics | [Public names](../src/env.d.ts), [form](../src/components/Pay/PayYoomoney.tsx) and [notification handler](../public/PayYoomoneyNotification.php) | [integrations.md](integrations.md) | Providers, data flows or embeds change |
 | Understand delivery | [Local Dockerfile](../Dockerfile) and [CI](../.github/workflows/check.yml) | [deployment.md](deployment.md) | Hosting, release or recovery changes |
 | Understand a past decision | [Task history](../tasks/README.md) | [decisions/README.md](decisions/README.md) | A decision is made or superseded |
-| Set up another client | [Agent entry point](../AGENTS.md) | agents.md | Client version, mode or discovery changes |
+| Set up another client | [Agent entry point](../AGENTS.md) | [Client observations and fallbacks](agents.md) | Client version, mode or discovery changes |
 
 ## Resume or review work
 
@@ -27,16 +27,16 @@ rollout. Plain names in the guide column identify future files under docs/.
 2. [Compare the checkout](../AGENTS.md#review-and-handoff) with that record.
    Confirm the branch, base, HEAD and pending files. If work is missing,
    locate the verified copy with the owner before attempting recovery.
-3. Check [permissions](../AGENTS.md#communication-and-approvals). Record
+3. Check [permissions](../CONTRIBUTING.md#approvals). Record
    progress in the task before transferring it to another agent.
 
 ## Maintain the map
 
 Keep setup commands in the [root README](../README.md) and startup guidance
 in [AGENTS.md](../AGENTS.md). Update the task index as plans change status.
-The planned CONTRIBUTING.md will own language and approval rules. Task and
-review templates are planned for step 09. Once available, update them when
-the required handoff fields change.
+[Contributing](../CONTRIBUTING.md) owns language and approval rules. Update
+the [task](../tasks/templates/task.md) and [review](../tasks/templates/review.md)
+templates when the required handoff fields change.
 
 Update the relevant guide with its implementation. Link to the authoritative
 rule or measurement. Keep guides near 150 lines and decision records near

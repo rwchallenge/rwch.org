@@ -4,12 +4,15 @@ Real World Challenge website [rwch.org](https://rwch.org).
 
 Use the [documentation map](docs/README.md) to find editing guides,
 source files and task handoffs. Agents start with [AGENTS.md](AGENTS.md).
+See [Contributing](CONTRIBUTING.md) for roles, approvals and review.
 
 ## Development
 
 Use Node.js 26 LTS and npm. Local development and GitHub Actions share the
 exact version in [`.node-version`](.node-version). With fnm, run `fnm install`
-and `fnm use` from the repository root. Run `npm ci` after switching versions.
+and `fnm use` from the repository root. In a non-interactive shell, initialize
+fnm or prepend the pinned installation directory to that session's PATH.
+Check `node --version` and `npm --version` there. Run `npm ci` after switching versions.
 Copy `.env.example` to `.env` for local payment and analytics configuration.
 These public values are embedded in the site. Never put secrets in them.
 A clean clone can build without either file or a photo archive.

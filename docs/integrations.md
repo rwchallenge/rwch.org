@@ -27,7 +27,8 @@ recipient or notification payload. A build without variables can pass while
 the payment destination is unusable. Escalate release configuration to the owner.
 
 [GitHub funding metadata](../.github/FUNDING.yml) also lists Patreon.
-Confirm its current use with the owner before recommending it to visitors.
+On 2026-12-13 the owner indicated that the link is probably outdated.
+Leave it out of visitor recommendations until the owner confirms its status.
 
 ## Analytics and media
 

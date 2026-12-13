@@ -9,7 +9,7 @@ local dependency tree. Build may write tracked photos if originals exist.
 
 | Change | Automated checks | Manual evidence |
 | --- | --- | --- |
-| Docs | No Markdown check in CI yet. Automation is planned for step 12. | Check links, headings and task status. Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
+| Docs | Markdown checks in CI are planned. | Check links, headings and task status. Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
 | Content or routes | Build and verify | Inspect generated URLs, metadata, site navigation, year rollover and changed links. |
 | JPEGs or importer | Check staged photos, run tests, build and verify | Review orientation, metadata, crop, alt text and displayed size. |
 | UI | Lint, build and verify | [Keyboard, motion and layout checks](frontend.md#two-regression-checks), loading and JS comparison |
@@ -49,8 +49,11 @@ redirects or establish payment delivery. Verify changed output directly.
   To add a new original, use the owner's local [photo workflow](images.md).
 - A local archive enables real imports. Review the diff before staging.
   Local Docker is for server-side testing under owner control.
-- A cloud runner can check an authorized snapshot with dependencies and
-  sufficient Git metadata. Never supply private photos or payment data.
+- A cloud runner is an approved CI or build environment. It can check an
+  authorized revision with dependencies and the Git metadata required for
+  checks. A cloud client uses a remote AI model, even from a local CLI.
+  Follow [sharing limits](../AGENTS.md#safety-boundaries) for such clients.
+  Never supply private photos or payment data.
   Report missing history, browser or network access explicitly.
 - For browser work use a preview, keyboard, viewport controls, motion
   emulation, network inspection and the accessibility tree. Record actual
