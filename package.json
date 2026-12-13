@@ -15,6 +15,7 @@
     "check": "npm run check:tooling && astro check",
     "check:tooling": "tsc -p tsconfig.node.json",
     "check:photos": "node scripts/check-photos.ts",
+    "check:docs": "node scripts/check-docs.ts",
     "images": "node scripts/images.ts",
     "predev": "npm run images",
     "prestart": "npm run images",
