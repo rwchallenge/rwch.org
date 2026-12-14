@@ -32,11 +32,13 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 | Testing      | P2       | [Check generated links and year rollover](proposed/route-verification.md)              | Proposed |
 | Tooling      | P3       | [Investigate Tailwind class order in Astro](proposed/tailwind-astro-order.md)          | Proposed |
 | Frontend     | P3       | [Review theme and motion behavior](proposed/theme-motion.md)                           | Proposed |
+| Navigation   | P2       | [Roll the site over to the 2027 activity year](proposed/year-rollover-2027.md)         | Proposed |
 
 ## Archive
 
 | Area    | Branch                                | Plan                                                                                                                                                                | Status    |
 | ------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Content | zcode/actions-2026-refresh            | [Refresh activities for season 2026/2027](archive/2026-12-14-actions-2026-refresh.md) · [Summary](archive/2026-12-14-actions-2026-refresh.md#summary)               | Completed |
 | Tooling | codex/formatting-and-markdown-quality | [Formatting and Markdown quality](archive/2026-12-14-formatting-and-markdown-quality.md) · [Summary](archive/2026-12-14-formatting-and-markdown-quality.md#summary) | Completed |
 | Context | codex/shared-agent-context            | [Shared agent context](archive/2026-12-13-shared-agent-context.md) · [Summary](archive/2026-12-13-shared-agent-context.md#summary)                                  | Completed |
 | History | master                                | [Git image history cleanup](archive/2026-12-12-git-image-history-cleanup.md)                                                                                        | Completed |

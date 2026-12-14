@@ -67,11 +67,14 @@ const { Content } = await render(team);
             client:visible
           >
             {team.data?.images?.map((image, i) => (
-              <Image
-                src={image}
-                width={1024}
-                alt={`${team.data.title} — фото ${i + 1}`}
-              />
+              <div class="flex w-full flex-none items-center justify-center">
+                <Image
+                  src={image}
+                  width={1024}
+                  class="max-h-[600px] w-auto"
+                  alt={`${team.data.title} — фото ${i + 1}`}
+                />
+              </div>
             ))}
           </Carousel>
           <Content />

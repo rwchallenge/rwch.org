@@ -16,6 +16,12 @@ images:
   - './images/volleyball/06-urbo.jpg'
   - './images/volleyball/07-urbo-w.jpg'
   - './images/volleyball/08-gatchina-w.jpg'
+  - './images/volleyball/09-kvl2627-m1.jpg'
+  - './images/volleyball/10-kvl2627-m2.jpg'
+  - './images/volleyball/11-kvl2627-m3.jpg'
+  - './images/volleyball/12-kvl2627-w1.jpg'
+  - './images/volleyball/13-kvl2627-w2.jpg'
+  - './images/volleyball/14-kvl2627-w3.jpg'
 url: 'https://t.me/rw_volleyball'
 draft: false
 ---
@@ -24,11 +30,10 @@ draft: false
 
 ## Сейчас наши команды играют в турнирах
 
-- [КВЛ. Лига Медиум-Юг. Мужская команда "RWChallenge"](/actions/2025/kvl-m1-r1).
-- [КВЛ. Лига Медиум-Юг. Мужская команда "RWChallenge 3"](/actions/2025/kvl-m2-r1).
-- [КВЛ. Лига Женская "С". Женская команда "RWChallenge (w)"](/actions/2025/kvl-w-r1)</a>.
-- Поддерживаем участие в КВЛ (Лига Медиум-Юг) мужской команды <a href="https://v-open.spb.ru/component/volleychamp/?view=players&tid=537" target="_blank">"Патриот RW"</a>.
-- Поддерживаем участие в КВЛ (Лига Медиум-Юг) мужской команды <a href="https://v-open.spb.ru/component/volleychamp/?view=players&tid=1250" target="_blank">"Ходячие Мертвецы RW ГСТ"</a>.
+- [КВЛ. Лига Медиум-Юг D. Мужская команда "RWChallenge"](/actions/2026/kvl-rwchallenge-r1).
+- [КВЛ. Лига Хард-В C. Мужская команда "Патриот RW"](/actions/2026/kvl-patriot-rw-r1).
+- [КВЛ. Лига Медиум-Юг D. Мужская команда "RWChallenge 3"](/actions/2026/kvl-rwchallenge-3-r1).
+- [КВЛ. Женская лига С-Юг, группа В. Женская команда "RWChallenge (w)"](/actions/2026/kvl-rwchallenge-w-r1).
 
 ## Достижения команды
 

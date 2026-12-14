@@ -41,6 +41,19 @@ if (video && (video as string).indexOf('//vk') >= 0) {
     vkVideoUrl = `https://vkvideo.ru/video_ext.php?oid=${vkVideoOid}&id=${vkVideoId}&hd=2`;
   }
 }
+
+// Archived records that invite support («Ищем поддержку») render only
+// the welcome image; records without the invitation render as authored.
+const isArchived = status === 'Archive';
+
+const welcomeSeeksSupport = Boolean(
+  welcome &&
+  `${welcome.header ?? ''}${welcome.content.join('')}`.includes(
+    'Ищем поддержку',
+  ),
+);
+
+const welcomeHtml = welcome ? welcome.content.join('') : '';
 ---
 
 <main>
@@ -136,21 +149,34 @@ if (video && (video as string).indexOf('//vk') >= 0) {
 
           <div class="post mt-8">{description}</div>
 
-          {welcome && (
-            <section class="post mt-8">
-              <h3>{welcome.header}</h3>
-              {welcome.image && (
-                <figure class="flex justify-center">
-                  <Image
-                    src={welcome.image}
-                    height={600}
-                    alt={welcome.header}
-                  />
-                </figure>
-              )}
-              <Fragment set:html={welcome.content.join('')} />
-            </section>
-          )}
+          {welcome &&
+            (isArchived && welcomeSeeksSupport ? (
+              welcome.image && (
+                <section class="post mt-8">
+                  <figure class="flex justify-center">
+                    <Image
+                      src={welcome.image}
+                      height={600}
+                      alt={welcome.header}
+                    />
+                  </figure>
+                </section>
+              )
+            ) : (
+              <section class="post mt-8">
+                <h3>{welcome.header}</h3>
+                {welcome.image && (
+                  <figure class="flex justify-center">
+                    <Image
+                      src={welcome.image}
+                      height={600}
+                      alt={welcome.header}
+                    />
+                  </figure>
+                )}
+                {welcomeHtml && <Fragment set:html={welcomeHtml} />}
+              </section>
+            ))}
 
           {video && (
             <div class="post mt-8">
@@ -194,11 +220,14 @@ if (video && (video as string).indexOf('//vk') >= 0) {
                 client:visible
               >
                 {(images as ImageMetadata[]).map((img, i) => (
-                  <Image
-                    src={img}
-                    width={1024}
-                    alt={`${title} — фото ${i + 1}`}
-                  />
+                  <div class="flex w-full flex-none items-center justify-center">
+                    <Image
+                      src={img}
+                      width={1024}
+                      class="max-h-[600px] w-auto"
+                      alt={`${title} — фото ${i + 1}`}
+                    />
+                  </div>
                 ))}
               </Carousel>
             </div>
