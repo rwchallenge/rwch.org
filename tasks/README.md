@@ -7,9 +7,10 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 ## Current work
 
-| Area     | Branch                 | Plan                                                                                                                                                                        | Status  |
-| -------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| Security | codex/dependabot-audit | [Dependabot audit and remediation](active/dependabot-audit.md) · [Recheck 2026-12-28](active/dependabot-audit.md#follow-up) · [Handoff](active/dependabot-audit.md#handoff) | Blocked |
+| Area     | Branch                     | Plan                                                                                                                                                                        | Status  |
+| -------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Content  | zcode/actions-2026-refresh | [Refresh activities for season 2026/2027](active/actions-2026-refresh.md)                                                                                                   | Active  |
+| Security | codex/dependabot-audit     | [Dependabot audit and remediation](active/dependabot-audit.md) · [Recheck 2026-12-28](active/dependabot-audit.md#follow-up) · [Handoff](active/dependabot-audit.md#handoff) | Blocked |
 
 ## Proposals
 
@@ -32,6 +33,7 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 | Testing      | P2       | [Check generated links and year rollover](proposed/route-verification.md)              | Proposed |
 | Tooling      | P3       | [Investigate Tailwind class order in Astro](proposed/tailwind-astro-order.md)          | Proposed |
 | Frontend     | P3       | [Review theme and motion behavior](proposed/theme-motion.md)                           | Proposed |
+| Navigation   | P2       | [Roll the site over to the 2027 activity year](proposed/year-rollover-2027.md)         | Proposed |
 
 ## Archive
 

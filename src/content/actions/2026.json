@@ -1,54 +1,121 @@
 [
   {
-    "id": 1,
-    "slug": "kvl-m2-r1",
-    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1306",
-    "title": "КВЛ Сезон 2025/2026 Второй круг Муж 2",
-    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Медиум-Юг 2. Вторая мужская команда.",
+    "id": 10,
+    "slug": "kvl-rwchallenge-w-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1215",
+    "title": "КВЛ Сезон 2026/2027 Первый круг RWChallenge (w)",
+    "description": "\"Клуб любителей волейбола\". Сезон 2026/2027. Первый круг. Женская лига С-Юг, группа В. Женская команда.",
     "category": "Volleyball",
     "status": "Active",
-    "begin": "2026-02-06",
-    "end": "",
+    "begin": "2026-10-11",
     "place": {
       "name": "Школа 553",
       "url": "https://spbschool553.com",
       "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": [
+      "./images/2026/kvl-rwchallenge-w-r1/01.jpg",
+      "./images/2026/kvl-rwchallenge-w-r1/02.jpg",
+      "./images/2026/kvl-rwchallenge-w-r1/03.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "kvl-rwchallenge-3-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1306",
+    "title": "КВЛ Сезон 2026/2027 Первый круг RWChallenge 3",
+    "description": "\"Клуб любителей волейбола\". Сезон 2026/2027. Первый круг. Медиум-Юг D. Третья мужская команда.",
+    "category": "Volleyball",
+    "status": "Active",
+    "begin": "2026-10-08",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": ["./images/2026/kvl-rwchallenge-3-r1/01.jpg"]
+  },
+  {
+    "id": 8,
+    "slug": "kvl-patriot-rw-r1",
+    "url": "https://v-open.spb.ru/index.php?option=com_volleychamp&view=players&tid=537",
+    "title": "КВЛ Сезон 2026/2027 Первый круг Патриот RW",
+    "description": "\"Клуб любителей волейбола\". Сезон 2026/2027. Первый круг. Хард-В C. Вторая мужская команда.",
+    "category": "Volleyball",
+    "status": "Active",
+    "begin": "2026-10-11",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": ["./images/2026/kvl-patriot-rw-r1/01.jpg"]
+  },
+  {
+    "id": 7,
+    "slug": "kvl-rwchallenge-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=920",
+    "title": "КВЛ Сезон 2026/2027 Первый круг RWChallenge",
+    "description": "\"Клуб любителей волейбола\". Сезон 2026/2027. Первый круг. Медиум-Юг D. Первая мужская команда.",
+    "category": "Volleyball",
+    "status": "Active",
+    "begin": "2026-10-11",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": ["./images/2026/kvl-rwchallenge-r1/01.jpg"]
+  },
+  {
+    "id": 6,
+    "slug": "rus3div",
+    "url": "https://www.rfs.ru/3div2026",
+    "title": "Третья лига 2026. Финальный этап",
+    "description": "Финальный этап Первенства России по футболу среди мужских команд Третьей лиги сезона 2026 года. Группа А. Санкт-Петербург представляла команда \"РВЧеллендж — ЦФКСиЗ КР\".",
+    "category": "Football",
+    "status": "Archive",
+    "begin": "2026-11-05",
+    "end": "2026-11-11",
+    "place": {
+      "name": "Национальный футбольный центр Мацеста",
+      "url": "https://www.rfs.ru/3div2026",
+      "address": "Сочи, Адлерский район"
+    },
+    "images": [
+      "./images/2026/rus3div/01.jpg",
+      "./images/2026/rus3div/02.jpg",
+      "./images/2026/rus3div/03.jpg",
+      "./images/2026/rus3div/04.jpg",
+      "./images/2026/rus3div/05.jpg",
+      "./images/2026/rus3div/06.jpg",
+      "./images/2026/rus3div/08.jpg",
+      "./images/2026/rus3div/09.jpg",
+      "./images/2026/rus3div/10.jpg",
+      "./images/2026/rus3div/11.jpg"
+    ],
+    "result": {
+      "header": "Фото",
+      "content": [
+        "<p style='margin-bottom: 1rem'>Фото: <a href='https://www.rfs.ru/3div2026/media' target='_blank'>РФС</a>, фотограф Валерия Лихачёва.</p>"
+      ]
     }
   },
   {
-    "id": 2,
-    "slug": "kvl-m1-r1",
-    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=920",
-    "title": "КВЛ Сезон 2025/2026 Второй круг Муж",
-    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Медиум-Юг 1. Первая мужская команда.",
-    "category": "Volleyball",
-    "status": "Active",
-    "begin": "2026-02-07",
-    "end": "",
+    "id": 5,
+    "slug": "spbcup",
+    "url": "https://stat.ffspb.org/tournament44316",
+    "title": "Кубок СПб по футболу 2026",
+    "description": "Кубок Санкт-Петербурга по футболу среди мужских команд спортивного сезона 2026 года.",
+    "category": "Football",
+    "status": "Archive",
+    "begin": "2026-05-25",
+    "end": "2026-06-15",
     "place": {
-      "name": "Школа 553",
-      "url": "https://spbschool553.com",
-      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
-    },
-    "images": ["./images/2026/kvl-m1-r1/01.jpg"],
-    "video": "https://vk.com/video-204270291_456239132"
-  },
-  {
-    "id": 3,
-    "slug": "kvl-w-r1",
-    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1215",
-    "title": "КВЛ Сезон 2025/2026 Второй круг Жен",
-    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Женская Лига Лайт-Юг 2. Женская команда.",
-    "category": "Volleyball",
-    "status": "Active",
-    "begin": "2026-02-08",
-    "end": "",
-    "place": {
-      "name": "Школа 553",
-      "url": "https://spbschool553.com",
-      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
-    },
-    "images": ["./images/2026/kvl-w-r1/01.jpg"]
+      "name": "СКА Арена",
+      "url": "https://skaarena.ru/",
+      "address": "Санкт-Петербург, пр. Юрия Гагарина, 8"
+    }
   },
   {
     "id": 4,
@@ -68,22 +135,75 @@
       ]
     },
     "category": "Football",
-    "status": "Target",
-    "begin": "2026-05-01",
-    "end": "",
+    "status": "Archive",
+    "begin": "2026-05-20",
+    "end": "2026-10-31",
     "place": {
       "name": "СК \"Nova Arena\"",
       "url": "https://www.novaarena.ru",
       "address": "Санкт-Петербург, Гражданский проспект, 100"
     },
-    "video": "https://vk.com/video-204268670_456239143",
+    "video": "https://vkvideo.ru/video-212289738_456240766",
     "images": [
       "./images/2026/spbchamp/01.jpg",
       "./images/2026/spbchamp/02.jpg",
       "./images/2026/spbchamp/03.jpg",
       "./images/2026/spbchamp/04.jpg",
       "./images/2026/spbchamp/05.jpg",
-      "./images/2026/spbchamp/06.jpg"
+      "./images/2026/spbchamp/06.jpg",
+      "./images/2026/spbchamp/07.jpg",
+      "./images/2026/spbchamp/08.jpg"
     ]
+  },
+  {
+    "id": 3,
+    "slug": "kvl-w-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1215",
+    "title": "КВЛ Сезон 2025/2026 Второй круг Жен",
+    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Женская Лига Лайт-Юг 2. Женская команда.",
+    "category": "Volleyball",
+    "status": "Archive",
+    "begin": "2026-02-08",
+    "end": "2026-05-17",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": ["./images/2026/kvl-w-r1/01.jpg"]
+  },
+  {
+    "id": 2,
+    "slug": "kvl-m1-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=920",
+    "title": "КВЛ Сезон 2025/2026 Второй круг Муж",
+    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Медиум-Юг 1. Первая мужская команда.",
+    "category": "Volleyball",
+    "status": "Archive",
+    "begin": "2026-02-07",
+    "end": "2026-05-18",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    },
+    "images": ["./images/2026/kvl-m1-r1/01.jpg"],
+    "video": "https://vk.com/video-204270291_456239132"
+  },
+  {
+    "id": 1,
+    "slug": "kvl-m2-r1",
+    "url": "https://v-open.spb.ru/component/volleychamp/?view=players&tid=1306",
+    "title": "КВЛ Сезон 2025/2026 Второй круг Муж 2",
+    "description": "\"Клуб любителей волейбола\". Сезон 2025/2026. Второй круг. Медиум-Юг 2. Вторая мужская команда.",
+    "category": "Volleyball",
+    "status": "Archive",
+    "begin": "2026-02-06",
+    "end": "2026-05-14",
+    "place": {
+      "name": "Школа 553",
+      "url": "https://spbschool553.com",
+      "address": "Санкт-Петербург, ул. Ярослава Гашека, 4, корп. 4"
+    }
   }
 ]

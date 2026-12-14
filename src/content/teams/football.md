@@ -11,6 +11,8 @@ skills:
   - '6x6 Оле Премиум'
   - '5x5 (футзал) Кубок Степанова'
 images:
+  - './images/football/01-spbchamp26.jpg'
+  - './images/football/01-rus3div.jpg'
   - './images/football/01-russiacup.jpg'
   - './images/football/01-spbcup24.jpg'
   - './images/football/01-spbsupercup25.jpg'
@@ -40,7 +42,7 @@ draft: false
 
 ## Команда играет в ведущих турнирах Санкт-Петербурга
 
-- <a href="/actions/2025/spbchamp">Чемпионат города 11х11</a>.
+- <a href="/actions/2026/spbchamp">Чемпионат города 11х11</a>.
 - <a href="/actions/2024/spbchamp-beach">Чемпионат города по пляжному футболу</a>.
 - <a href="/actions/2024/ole-t1">Суперлига Оле Пари 8х8</a>.
 - <a href="/actions/2024/pfc">ПФК Первый дивизион 7х7</a>.
@@ -48,6 +50,7 @@ draft: false
 
 ## Достижения команды
 
+- I место <a href="/actions/2026/spbchamp">Чемпионата СПб по футболу 2026</a>. Формат: 11х11.
 - I место <a href="/actions/2025/spbsupercup">Суперкубок СПб по футболу 2025</a>. Формат: 11х11.
 - II место <a href="/actions/2024/pfc-autumn">Premier Football Cup Осень 2024</a>, Первый дивизион. Формат: 7х7.
 - I место <a href="/actions/2024/spbcup">Кубок СПб по футболу среди мужских команд сезона 2024 года</a>. Формат: 11х11.
