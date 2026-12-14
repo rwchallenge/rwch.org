@@ -7,7 +7,9 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 ## Current work
 
-No active tasks.
+| Area    | Branch                                | Plan                                                                                                                                        | Status |
+| ------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| Tooling | codex/formatting-and-markdown-quality | [Formatting and Markdown quality](active/formatting-and-markdown-quality.md) · [Handoff](active/formatting-and-markdown-quality.md#handoff) | Review |
 
 ## Proposals
 
@@ -28,6 +30,7 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 | Images       | P2       | [Recover import state safely](proposed/photo-cache.md)                                 | Proposed |
 | Images       | P2       | [Assist manual photo privacy checks](proposed/photo-metadata.md)                       | Proposed |
 | Testing      | P2       | [Check generated links and year rollover](proposed/route-verification.md)              | Proposed |
+| Tooling      | P3       | [Investigate Tailwind class order in Astro](proposed/tailwind-astro-order.md)          | Proposed |
 | Frontend     | P3       | [Review theme and motion behavior](proposed/theme-motion.md)                           | Proposed |
 
 ## Archive
