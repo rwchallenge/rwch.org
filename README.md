@@ -18,19 +18,22 @@ These public values are embedded in the site. Never put secrets in them.
 A clean clone can build without either file or a photo archive.
 Set both values for deployments and verify the payment recipient before publishing.
 
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` or `npm start` | Import new photos and serve http://localhost:3000 |
-| `npm run images` | Import JPEGs manually, including while dev is running |
-| `npm run check:docs` | Check guide links, commands, task metadata and decision references |
-| `npm run check:photos` | Check tracked JPEG limits and private folders after staging photos |
-| `npm run lint:all` | Check source and scripts |
-| `npm run check:tooling` | Type-check Node scripts and configuration files without emitting JavaScript |
-| `npm run check` | Check tooling and the Astro site |
-| `npm test` | Exercise photo imports and documentation checks in temporary directories |
-| `npm run build` | Import, check types and build dist |
-| `npm run verify` | Check built pages, images, sitemap and canonical URLs |
-| `npm run preview` | Serve the built site locally |
+| Command                      | Purpose                                                                        |
+| ---------------------------- | ------------------------------------------------------------------------------ |
+| `npm run dev` or `npm start` | Import new photos and serve http://localhost:3000                              |
+| `npm run images`             | Import JPEGs manually, including while dev is running                          |
+| `npm run check:docs`         | Check guide links, commands, task metadata and decision references             |
+| `npm run format`             | Format src and all project Markdown, including archived plans and site content |
+| `npm run format:check`       | Check the same src and Markdown files without writing                          |
+| `npm run lint:md`            | Check Markdown structure, including site-specific rules                        |
+| `npm run check:photos`       | Check tracked JPEG limits and private folders after staging photos             |
+| `npm run lint:all`           | Run ESLint, Markdown linting and the formatting check used in CI               |
+| `npm run check:tooling`      | Type-check Node scripts and configuration files without emitting JavaScript    |
+| `npm run check`              | Check tooling and the Astro site                                               |
+| `npm test`                   | Exercise photo imports and documentation checks in temporary directories       |
+| `npm run build`              | Import, check types and build dist                                             |
+| `npm run verify`             | Check built pages, images, sitemap and canonical URLs                          |
+| `npm run preview`            | Serve the built site locally                                                   |
 
 ## TypeScript tooling
 
@@ -43,6 +46,12 @@ and the root configuration files against `tsconfig.node.json`. Astro uses
 
 See [Coding style and targeted fixes](AGENTS.md#coding-style) and
 [completion checks](AGENTS.md#completion-checks).
+
+Install the [recommended VS Code extensions](.vscode/extensions.json).
+Use Format Document for Markdown with Prettier. The markdownlint extension
+reads the [CLI configuration](.markdownlint-cli2.jsonc). Run checks from
+the repository root and follow the [Markdown workflow](docs/testing.md#markdown-workflow)
+for targeted fixes. Review the diff before staging any bulk formatting.
 
 ## Photos
 

@@ -36,14 +36,14 @@ the matching import path would be
 
 ## Import behavior and recovery
 
-| Situation | Expected action |
-| --- | --- |
-| Clean checkout without originals | The importer exits. Use the committed inputs for builds. |
-| Upright JPEG within 2048 px | Bytes pass through, including metadata. A file can still exceed 3 MiB. Re-export a smaller working source and recheck. Repeating the same import cannot fix it. |
-| Oversized or rotated JPEG | Auto-orient, fit inside 2048 × 2048 without enlargement and encode JPEG at quality 92 with 4:4:4 sampling. Inspect the result. |
-| Other format | The importer skips it. Manually review size, privacy, browser output and references. The JPEG check does not cover it. |
+| Situation                              | Expected action                                                                                                                                                     |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Clean checkout without originals       | The importer exits. Use the committed inputs for builds.                                                                                                            |
+| Upright JPEG within 2048 px            | Bytes pass through, including metadata. A file can still exceed 3 MiB. Re-export a smaller working source and recheck. Repeating the same import cannot fix it.     |
+| Oversized or rotated JPEG              | Auto-orient, fit inside 2048 × 2048 without enlargement and encode JPEG at quality 92 with 4:4:4 sampling. Inspect the result.                                      |
+| Other format                           | The importer skips it. Manually review size, privacy, browser output and references. The JPEG check does not cover it.                                              |
 | Independent edits or lost import cache | Back up both files, compare visually and choose the intended version with the owner. Move the conflicting target aside privately before reimport. Inspect the diff. |
-| Removed original | The prepared file remains. Check references before considering deletion. |
+| Removed original                       | The prepared file remains. Check references before considering deletion.                                                                                            |
 
 The importer compares input and output stamps in `.image-cache/photos.json`
 and uses digests when processing changed pairs. Keep this private cache

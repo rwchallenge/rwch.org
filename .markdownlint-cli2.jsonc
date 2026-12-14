@@ -1,0 +1,45 @@
+{
+  "globs": ["**/*.md"],
+  "gitignore": ".gitignore",
+  "ignores": [
+    ".git/**",
+    ".agents/**",
+    ".codex/**",
+    ".env*",
+    "originals/**",
+    ".image-cache/**",
+    "tasks/active/review-*.md",
+    "**/{node_modules,dist,.astro}/**",
+  ],
+  "config": {
+    // Prettier handles layout. check-docs validates local links and anchors.
+    "default": false,
+    "MD001": true,
+    "MD004": { "style": "consistent" },
+    "MD022": true,
+    "MD024": { "siblings_only": true },
+    "MD025": true,
+    "MD031": true,
+    "MD032": true,
+    "MD040": true,
+    "MD041": true,
+  },
+  "overrides": [
+    {
+      // GitHub supplies the PR title.
+      "filter": [".github/pull_request_template.md"],
+      "combine": "merge",
+      "config": { "MD041": false },
+    },
+    {
+      // Astro supplies the page title. Preserve two-space hard breaks.
+      "filter": ["src/content/**/*.md"],
+      "combine": "merge",
+      "config": {
+        "MD041": false,
+        "MD009": { "br_spaces": 2 },
+        "MD051": true,
+      },
+    },
+  ],
+}

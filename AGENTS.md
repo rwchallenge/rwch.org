@@ -101,6 +101,9 @@ the recorded state and the actual files before resuming.
 - Check the diff and new files. Update affected guides. Update the task
   index when a task is added, moved or its indexed information changes.
   Run `npm run check:docs` after documentation or npm script changes.
+  Follow the [Markdown workflow](docs/testing.md#markdown-workflow) for
+  guides, archives and public content. Preserve historical statements,
+  frontmatter and hard breaks. Keep fixes scoped to the task.
 - Run `npm run lint:all` before committing. GitHub Actions uses the same command.
 - Run `npm test` for tooling changes. For output changes run `npm run build`
   and then `npm run verify`. Inspect changed routes directly. The verifier
@@ -116,6 +119,8 @@ the recorded state and the actual files before resuming.
   statement spans multiple lines. This includes imports, declarations and
   calls. Keep attached comments with their statements and preserve import groups.
 
-Prettier controls wrapping and indentation. For a targeted fix, run
+Prettier controls wrapping and indentation. `npm run format` writes to
+src and all project Markdown. Use `npm run format:check` to inspect first.
+For a targeted code fix, run
 `npm exec -- eslint --fix src/components/Carousel.tsx` with the relevant path,
 then run `npm run lint:all`. The policy lives in `eslint.config.ts`.

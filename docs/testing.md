@@ -7,14 +7,14 @@ local dependency tree. Build may write tracked photos if originals exist.
 
 ## Select checks
 
-| Change | Automated checks | Manual evidence |
-| --- | --- | --- |
-| Docs | Run `npm run check:docs` and test checker changes with `npm test`. | Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
-| Content or routes | Build and verify | Inspect generated URLs, metadata, site navigation, year rollover and changed links. |
-| JPEGs or importer | Check staged photos, run tests, build and verify | Review orientation, metadata, crop, alt text and displayed size. |
-| UI | Lint, build and verify | [Keyboard, motion and layout checks](frontend.md#two-regression-checks), loading and JS comparison |
-| Scripts or configuration | Lint, tests and build, then verify output | Exercise failures and compare tracked files before and after. |
-| Integration | Build with public variables absent and inspect markup | Inspect links and form fields offline. See [integration limits](integrations.md). |
+| Change                   | Automated checks                                                   | Manual evidence                                                                                     |
+| ------------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| Docs                     | Run `npm run check:docs` and test checker changes with `npm test`. | Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
+| Content or routes        | Build and verify                                                   | Inspect generated URLs, metadata, site navigation, year rollover and changed links.                 |
+| JPEGs or importer        | Check staged photos, run tests, build and verify                   | Review orientation, metadata, crop, alt text and displayed size.                                    |
+| UI                       | Lint, build and verify                                             | [Keyboard, motion and layout checks](frontend.md#two-regression-checks), loading and JS comparison  |
+| Scripts or configuration | Lint, tests and build, then verify output                          | Exercise failures and compare tracked files before and after.                                       |
+| Integration              | Build with public variables absent and inspect markup              | Inspect links and form fields offline. See [integration limits](integrations.md).                   |
 
 Run `npm run lint:all` before any commit. For the complete local sequence
 matching [CI](../.github/workflows/check.yml), run from the root and stop
@@ -43,6 +43,25 @@ It looks for canonical URLs,
 sitemap membership, specific malformed Open Graph tags and missing local
 image sources. It does not visit every link, execute React, exercise timed
 redirects or establish payment delivery. Verify changed output directly.
+
+## Markdown workflow
+
+Run `npm run lint:md` to check Markdown structure. The PR template and
+site content get titles from their surrounding pages. Site checks also
+cover fragments and trailing spaces. Preserve two spaces for a hard break.
+See the [rules](../.markdownlint-cli2.jsonc) and [format exclusions](../.prettierignore).
+
+Read the file, line and rule ID in each diagnostic. Correct heading levels
+and fence languages by hand. To apply supported fixes to one guide, run
+`npm run lint:md -- --no-globs --fix docs/testing.md` with its path.
+Keep `--no-globs` to avoid including every Markdown file. Format just that
+file with `npm exec -- prettier --write docs/testing.md`. Review the diff.
+Use `npm run format` only for an intentional full pass over src and Markdown.
+
+Run `npm run lint:all` again. It stops at the first failing stage in
+ESLint, markdownlint and Prettier order. These checks do not apply fixes.
+Run `npm run check:docs` separately for project conventions. For public
+content changes, build, verify and inspect the affected pages.
 
 ## Documentation checks
 

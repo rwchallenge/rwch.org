@@ -48,16 +48,16 @@ isolated parallel work supported. The owner approves scope and publication.
 
 ### Sources of truth
 
-| Question | Authority | How to keep it current |
-| --- | --- | --- |
-| How should an agent start? | Root AGENTS.md | Link relevant guidance by task and preserve existing style rules. |
-| Which language should the team use? | CONTRIBUTING.md | Link from AGENTS.md and templates. Keep site languages in docs/project.md. |
-| How do I run the site? | README.md | Keep setup and common commands aligned with package.json and .node-version. |
-| What does the site do? | docs/project.md and docs/architecture.md | Distinguish owner decisions, observed behavior and future plans. |
-| What does the code enforce? | Schemas, scripts, configs and workflows | Link the implementation and test the behavior. Avoid copied version tables. |
-| Why was a choice made? | docs/decisions/ | Record trade-offs and supersession. Keep historical measurements intact. |
-| Who approves changes? | CONTRIBUTING.md | Link the policy from tasks/README.md, templates and agent instructions. |
-| What is in progress? | tasks/active/ and its index | Update after checkpoints and before handoff. Archive verified outcomes. |
+| Question                            | Authority                                | How to keep it current                                                      |
+| ----------------------------------- | ---------------------------------------- | --------------------------------------------------------------------------- |
+| How should an agent start?          | Root AGENTS.md                           | Link relevant guidance by task and preserve existing style rules.           |
+| Which language should the team use? | CONTRIBUTING.md                          | Link from AGENTS.md and templates. Keep site languages in docs/project.md.  |
+| How do I run the site?              | README.md                                | Keep setup and common commands aligned with package.json and .node-version. |
+| What does the site do?              | docs/project.md and docs/architecture.md | Distinguish owner decisions, observed behavior and future plans.            |
+| What does the code enforce?         | Schemas, scripts, configs and workflows  | Link the implementation and test the behavior. Avoid copied version tables. |
+| Why was a choice made?              | docs/decisions/                          | Record trade-offs and supersession. Keep historical measurements intact.    |
+| Who approves changes?               | CONTRIBUTING.md                          | Link the policy from tasks/README.md, templates and agent instructions.     |
+| What is in progress?                | tasks/active/ and its index              | Update after checkpoints and before handoff. Archive verified outcomes.     |
 
 ### Boundaries
 
@@ -112,14 +112,14 @@ pending edits. Use the following groups only after Gate 2. Prepare each group
 from verified copies without interactive staging or overwriting the checkout.
 Compare the combined result with the approved file manifest before push.
 
-| Group | Files and versions |
-| --- | --- |
-| Plan | Gate 1 plan and tasks/README.md index entry |
-| Guides | README.md and docs/ from block B, including the initial docs/testing.md |
-| Collaboration | AGENTS.md, CONTRIBUTING.md, PR template, task templates, proposed tasks, updated index, .gitignore review and environment rules, docs/agents.md and map changes from block C |
-| Validation | scripts/check-docs.ts and its test, package.json, .github/workflows/check.yml and final docs/testing.md |
-| Review | Reviewed progress in the plan and any later corrections grouped with their affected files |
-| Archive after CI | Dated plan with Summary and updated index |
+| Group            | Files and versions                                                                                                                                                           |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Plan             | Gate 1 plan and tasks/README.md index entry                                                                                                                                  |
+| Guides           | README.md and docs/ from block B, including the initial docs/testing.md                                                                                                      |
+| Collaboration    | AGENTS.md, CONTRIBUTING.md, PR template, task templates, proposed tasks, updated index, .gitignore review and environment rules, docs/agents.md and map changes from block C |
+| Validation       | scripts/check-docs.ts and its test, package.json, .github/workflows/check.yml and final docs/testing.md                                                                      |
+| Review           | Reviewed progress in the plan and any later corrections grouped with their affected files                                                                                    |
+| Archive after CI | Dated plan with Summary and updated index                                                                                                                                    |
 
 ### Review retention
 
@@ -146,19 +146,19 @@ with team checkpoints. Gate 2 still applies to commits and publication.
 ### A. Establish the entry points
 
 - [x] **01. Inventory** — after Gate 1, compare tracked instructions, README,
-  task history, routes, schemas, scripts, integrations and workflow with the
-  owner record above. Check ESLint scope across TS, TSX, Astro and JS.
-  Record gaps and conflicting claims under Verification. Each gap
-  must have a destination or an explicit reason for deferral.
+      task history, routes, schemas, scripts, integrations and workflow with the
+      owner record above. Check ESLint scope across TS, TSX, Astro and JS.
+      Record gaps and conflicting claims under Verification. Each gap
+      must have a destination or an explicit reason for deferral.
 - [x] **02. Agent entry point** — after 01, keep a single root AGENTS.md with mission,
-  startup checks, task-based reading paths, safety boundaries, style and
-  completion criteria. Target 100–150 lines. Verify a reader can find the
-  photo, frontend, language, review and approval rules without reading the archives.
+      startup checks, task-based reading paths, safety boundaries, style and
+      completion criteria. Target 100–150 lines. Verify a reader can find the
+      photo, frontend, language, review and approval rules without reading the archives.
 - [x] **03. Documentation map** — after 01–02, create docs/README.md and link
-  it from README.md. Assign each document a purpose and update trigger.
-  Verify all destinations when the remaining chapters are present.
-  Keep one authoritative location per fact. Aim for 150 lines per guide
-  and 60 per ADR. Link to longer evidence in task archives.
+      it from README.md. Assign each document a purpose and update trigger.
+      Verify all destinations when the remaining chapters are present.
+      Keep one authoritative location per fact. Aim for 150 lines per guide
+      and 60 per ADR. Link to longer evidence in task archives.
 
 **Checkpoint A:** Check the map against a content edit, a UI change and an
 interrupted task. No client-specific setup should be required to read it.
@@ -167,46 +167,46 @@ Ask a fresh reader to locate these three paths and flag missing signposts.
 ### B. Capture project knowledge
 
 - [x] **04. Domain and architecture** — after 03, write docs/project.md and
-  docs/architecture.md. Explain the mission, ownership, glossary, directory
-  map, build flow, Astro/React boundaries and both TypeScript projects.
-  Trace all page patterns and redirects against src/pages and astro.config.ts.
-  Flag uncertain business meanings such as Investor for owner input.
+      docs/architecture.md. Explain the mission, ownership, glossary, directory
+      map, build flow, Astro/React boundaries and both TypeScript projects.
+      Trace all page patterns and redirects against src/pages and astro.config.ts.
+      Flag uncertain business meanings such as Investor for owner input.
 - [x] **05. Content and photos** — after 04, write docs/content.md and
-  docs/images.md.
+      docs/images.md.
   - [x] Cover the four collections, annual JSON arrays, Markdown,
-  slugs, dates, status, results, video and relative image paths. Walk through
-  adding an event and a new year. Verify examples against src/content.config.ts
-  and existing records.
+        slugs, dates, status, results, video and relative image paths. Walk through
+        adding an event and a new year. Verify examples against src/content.config.ts
+        and existing records.
   - [x] Trace the nine tracked JPEG imports from src/content/about/images/
-    through src/pages/about.astro and Astro Image to generated output.
-    Explain this non-collection path in the content and image guides.
+        through src/pages/about.astro and Astro Image to generated output.
+        Explain this non-collection path in the content and image guides.
   - [x] Verify static refresh redirects, year rollover without new data,
-  optional category/status fields required by renderers, unfiltered draft
-  paths and trusted HTML fields without changing behavior.
+        optional category/status fields required by renderers, unfiltered draft
+        paths and trusted HTML fields without changing behavior.
   - [x] Trace one JPEG
-  through originals, import, cache conflicts, staging, metadata review,
-  check:photos and Astro output. Keep a short README quick start.
+        through originals, import, cache conflicts, staging, metadata review,
+        check:photos and Astro output. Keep a short README quick start.
 - [x] **06. Frontend** — after 04, write docs/frontend.md. Inspect real styles,
-  components and layouts. Cover visual identity, reusable components, island
-  hydration, icon imports, responsive layout, keyboard focus, motion, image
-  loading and future translation constraints. Verify examples against a
-  gallery and mobile navigation. Do not prescribe an unimplemented design system.
+      components and layouts. Cover visual identity, reusable components, island
+      hydration, icon imports, responsive layout, keyboard focus, motion, image
+      loading and future translation constraints. Verify examples against a
+      gallery and mobile navigation. Do not prescribe an unimplemented design system.
 - [x] **07. Verification and operations** — after 04–06, write docs/testing.md,
-  docs/integrations.md and docs/deployment.md. Map changes to automated and
-  browser checks and explain coverage gaps. Confirm YooMoney, PHP notifications,
-  analytics, embeds and public environment variable names from code. Record
-  local Docker testing and manual upload of dist. Distinguish CI from deployment.
-  Leave host-specific rollback steps unknown unless confirmed by the owner.
-  Compare clean, local and cloud capabilities, including photo import.
-  Record minimum browser capabilities. Confirm whether Dockerfile is also
-  used in production. Keep that unknown without owner evidence. Verify the
-  support status of php:7.2-apache and propose follow-up if unsupported.
+      docs/integrations.md and docs/deployment.md. Map changes to automated and
+      browser checks and explain coverage gaps. Confirm YooMoney, PHP notifications,
+      analytics, embeds and public environment variable names from code. Record
+      local Docker testing and manual upload of dist. Distinguish CI from deployment.
+      Leave host-specific rollback steps unknown unless confirmed by the owner.
+      Compare clean, local and cloud capabilities, including photo import.
+      Record minimum browser capabilities. Confirm whether Dockerfile is also
+      used in production. Keep that unknown without owner evidence. Verify the
+      support status of php:7.2-apache and propose follow-up if unsupported.
 - [x] **08. Decisions** — after 04–07, create docs/decisions/README.md and
-  six numbered ADRs in two batches. First cover static generation, image
-  processing and native TypeScript. Then cover hydration, code style and Git
-  photo history. Include context, alternatives, consequences, verification
-  and evidence. Check each against code or archived tasks. Mark reconstructed
-  rationale and unknown dates honestly. Link superseded decisions.
+      six numbered ADRs in two batches. First cover static generation, image
+      processing and native TypeScript. Then cover hydration, code style and Git
+      photo history. Include context, alternatives, consequences, verification
+      and evidence. Check each against code or archived tasks. Mark reconstructed
+      rationale and unknown dates honestly. Link superseded decisions.
 
 **Checkpoint B:** Follow an event from its JSON entry to the generated URL.
 Identify what a clean clone can verify and what requires owner knowledge.
@@ -216,50 +216,50 @@ Ask a fresh reader questions 1–3 below and record gaps.
 ### C. Make collaboration repeatable
 
 - [x] **09. Tasks and handoff** — after 03, extend tasks/README.md and add
-  tasks/templates/task.md and tasks/templates/review.md.
+      tasks/templates/task.md and tasks/templates/review.md.
   - [x] Define transitions for Proposed, Active, Blocked, Review, Completed
-    and Cancelled. Sort active rows by task name and archives newest first.
-    Completed means verified and archived. Track PR and merge separately.
-    Treat archives as dated snapshots.
+        and Cancelled. Sort active rows by task name and archives newest first.
+        Completed means verified and archived. Track PR and merge separately.
+        Treat archives as dated snapshots.
   - [x] Test consistent Markdown on this plan. Cover scope, dependencies,
-    affected paths, checks, risks, rollback and next action. Keep open questions
-    in the indexed task file and link resolved answers to their guide.
+        affected paths, checks, risks, rollback and next action. Keep open questions
+        in the indexed task file and link resolved answers to their guide.
   - [x] Record a Proposed copy review for InvestorList.astro (ивестором),
-    ActionList.astro (участвие) and the English mobile label in ActionCreate.astro.
-    Keep site changes outside this task.
+        ActionList.astro (участвие) and the English mobile label in ActionCreate.astro.
+        Keep site changes outside this task.
   - [x] Reserve `tasks/active/review-<task>-<reviewer>.md` for local reports.
-    Document review retention in tasks/README.md and reflect it in both
-    templates. Check that an archived plan stands alone after report removal.
+        Document review retention in tasks/README.md and reflect it in both
+        templates. Check that an archived plan stands alone after report removal.
   - [x] Require repository identity, worktree locator, branch, base, HEAD,
-    staged, unstaged and new paths in reviews. Keep machine paths private.
-    Rehearse resuming a task with no new commits.
+        staged, unstaged and new paths in reviews. Keep machine paths private.
+        Rehearse resuming a task with no new commits.
 - [x] **10. Contribution process** — after 07 and 09, write CONTRIBUTING.md
-  and .github/pull_request_template.md. Document both approval gates, small
-  edit exceptions, worktree isolation, shared-file coordination, focused
-  commits, blame exclusions, draft PRs and separate merge permission.
-  Test the process on a typo and a cross-cutting change. Explain how to
-  review uncommitted work without accidentally reviewing another checkout.
-  Define owner, planner, implementer, reviewer and validator responsibilities.
-  Require a Doc impact section listing affected guides or a reason for none.
-  Publish the owner record's team language policy in CONTRIBUTING.md.
-  Use `<client>/<task-slug>` for new agent branches unless overridden by the
-  owner or client. Keep codex/shared-agent-context through handoffs.
+      and .github/pull_request_template.md. Document both approval gates, small
+      edit exceptions, worktree isolation, shared-file coordination, focused
+      commits, blame exclusions, draft PRs and separate merge permission.
+      Test the process on a typo and a cross-cutting change. Explain how to
+      review uncommitted work without accidentally reviewing another checkout.
+      Define owner, planner, implementer, reviewer and validator responsibilities.
+      Require a Doc impact section listing affected guides or a reason for none.
+      Publish the owner record's team language policy in CONTRIBUTING.md.
+      Use `<client>/<task-slug>` for new agent branches unless overridden by the
+      owner or client. Keep codex/shared-agent-context through handoffs.
 - [x] **11. Client compatibility** — after 02 and 10, write docs/agents.md.
   - [x] Record discovery by client, version or mode, date, source and result
-    for Codex, ZCode, Qwen Code and the actual Qwen Cloud surface. Recheck
-    after client or mode changes. Record unverified modes explicitly.
+        for Codex, ZCode, Qwen Code and the actual Qwen Cloud surface. Recheck
+        after client or mode changes. Record unverified modes explicitly.
   - [x] Use the Qwen observation recorded under R9 in this plan as evidence
-    for one session only. Do not infer default behavior across clients.
+        for one session only. Do not infer default behavior across clients.
   - [x] Avoid nested AGENTS.md files. Check effective instruction conflicts
-    without copying private profiles. Add adapters only for proven gaps.
-    Supply a manual startup prompt for unsupported or unverified clients.
+        without copying private profiles. Add adapters only for proven gaps.
+        Supply a manual startup prompt for unsupported or unverified clients.
   - [x] Capture the agreed tool policy. Use Context7 for current library docs with
-    official documentation as fallback. Use Modern Web Guidance before frontend
-    work, try its CLI if missing and agree on an alternative if unavailable.
-    Map interview-me, spec-driven-development, planning-and-task-breakdown,
-    browser-testing-with-devtools and code-review-and-quality to their use cases.
-    Provide interview, template, browser and independent review alternatives.
-    Report actual tools used, substitutions and skipped checks.
+        official documentation as fallback. Use Modern Web Guidance before frontend
+        work, try its CLI if missing and agree on an alternative if unavailable.
+        Map interview-me, spec-driven-development, planning-and-task-breakdown,
+        browser-testing-with-devtools and code-review-and-quality to their use cases.
+        Provide interview, template, browser and independent review alternatives.
+        Report actual tools used, substitutions and skipped checks.
 
 **Checkpoint C:** Simulate two agents editing separate worktrees and one
 shared index. Confirm how to reconcile the index and transfer uncommitted
@@ -269,36 +269,36 @@ Obtain independent review of the collaboration workflow before block D.
 ### D. Test the documentation and deliver
 
 - [x] **12. Automated checks** — after 03–11, implement scripts/check-docs.ts,
-  scripts/check-docs.test.ts, npm run check:docs and a CI step. Document scope
-  in docs/testing.md.
+      scripts/check-docs.test.ts, npm run check:docs and a CI step. Document scope
+      in docs/testing.md.
   - [x] Select tracked and non-ignored new documentation via Git. Distinguish
-  task plans from review reports. Check local links and anchors, documented npm
-  scripts, machine-specific paths, task metadata, index/status consistency,
-  completed checklists and ADR references. Handle source line links, templates,
-  code samples, historical references and external URLs explicitly.
+        task plans from review reports. Check local links and anchors, documented npm
+        scripts, machine-specific paths, task metadata, index/status consistency,
+        completed checklists and ADR references. Handle source line links, templates,
+        code samples, historical references and external URLs explicitly.
   - [x] Use temporary positive and negative fixtures including bracketed
-  routes, backslashes and Cyrillic anchors. Exclude private and generated data.
-  Require actionable file/line diagnostics and a failing exit code for errors.
+        routes, backslashes and Cyrillic anchors. Exclude private and generated data.
+        Require actionable file/line diagnostics and a failing exit code for errors.
   - [x] Enable blocking CI after baseline and fixture checks pass. Manually
-  compare CI steps, PUBLIC_* names and Node requirements with docs and verify
-  blame revisions in a full checkout. Record skips in shallow environments.
+        compare CI steps, PUBLIC_* names and Node requirements with docs and verify
+        blame revisions in a full checkout. Record skips in shallow environments.
 - [x] **13. Fresh-context exercise** — after 12, give a separate agent only
-  the inspected snapshot without chat, prior answers or review reports.
-  Withhold this plan and its archive during the exercise. Supply only the
-  ten questions below and request evidence by path.
-  In a disposable checkout, have the agent add a synthetic event without
-  photos, build, run verify and locate the generated page. Discard the fixture
-  before comparing page paths. Never publish test data.
-  Record answers, gaps and retest results here. Distinguish this exercise
-  from testing actual instruction discovery in each client.
+      the inspected snapshot without chat, prior answers or review reports.
+      Withhold this plan and its archive during the exercise. Supply only the
+      ten questions below and request evidence by path.
+      In a disposable checkout, have the agent add a synthetic event without
+      photos, build, run verify and locate the generated page. Discard the fixture
+      before comparing page paths. Never publish test data.
+      Record answers, gaps and retest results here. Distinguish this exercise
+      from testing actual instruction discovery in each client.
 - [x] **14. Independent review** — after 13, have a different
-  reviewer inspect the exact task changes including new files. Record
-  findings, dispositions, checks and limitations. Resolve actionable issues
-  and rerun affected checks. Verify the item 14 recovery copy before Gate 2.
-  Present the result to the owner at Gate 2.
+      reviewer inspect the exact task changes including new files. Record
+      findings, dispositions, checks and limitations. Resolve actionable issues
+      and rerun affected checks. Verify the item 14 recovery copy before Gate 2.
+      Present the result to the owner at Gate 2.
 - [x] **Delivery after Gate 2.** After approval, commit logically, push the branch, open an English draft PR
-  against master and verify CI. Archive with a dated Summary and update the
-  index and PR links once checks pass. Verify the final revision again.
+      against master and verify CI. Archive with a dated Summary and update the
+      index and PR links once checks pass. Verify the final revision again.
 
 **Gate 2 — result approval.** Stop before any commit, push or PR until the
 owner approves the reviewed result. Small edits may omit a plan and independent
@@ -336,15 +336,15 @@ Use these checks for each recovery ID below.
 
 Step 01 used git ls-files, git status and targeted source searches.
 
-| Evidence and gap | Destination |
-| --- | --- |
-| AGENTS.md mentions scripts only. eslint.config.ts covers TS, TSX, Astro and JS. No task routing exists. | 02–03 |
+| Evidence and gap                                                                                                             | Destination                 |
+| ---------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| AGENTS.md mentions scripts only. eslint.config.ts covers TS, TSX, Astro and JS. No task routing exists.                      | 02–03                       |
 | README photo reference omits the year in its target path. scripts/images.ts preserves paths and 2026.json includes the year. | 03 quick start and 05 guide |
-| Four schemas plus direct About imports, build-year redirect, missing draft filters and unchecked map lookups need examples. | 04–05 |
-| BaseLayout and Action use different hydration timing. Existing styles and keyboard checks lack a guide. | 06 |
-| CI runs checks only. PUBLIC_* consumption, PHP handler and Dockerfile are visible. Hosting and rollback remain unknown. | 07, owner confirmation |
-| Four completed plans contain historical rationale. The index lacks handoff, review and approval rules. | 08–10 |
-| Client discovery evidence is session-specific. No documentation checks exist in package.json or check.yml. | 11–12 |
+| Four schemas plus direct About imports, build-year redirect, missing draft filters and unchecked map lookups need examples.  | 04–05                       |
+| BaseLayout and Action use different hydration timing. Existing styles and keyboard checks lack a guide.                      | 06                          |
+| CI runs checks only. PUBLIC_* consumption, PHP handler and Dockerfile are visible. Hosting and rollback remain unknown.      | 07, owner confirmation      |
+| Four completed plans contain historical rationale. The index lacks handoff, review and approval rules.                       | 08–10                       |
+| Client discovery evidence is session-specific. No documentation checks exist in package.json or check.yml.                   | 11–12                       |
 
 Copy `01` restored and verified. Step 02 added direct routes for photos,
 UI, language, approvals and reviews. The map follows in step 03.
@@ -376,12 +376,12 @@ before reading files. Record this observation in step 11 for this CLI only.
 Chrome DevTools MCP failed to start. No browser checks were requested.
 All five reviewed files matched the source by SHA-256 after review.
 
-| Finding | Disposition |
-| --- | --- |
-| Photo check missing from command table | Verified package.json and added the README entry. |
+| Finding                                | Disposition                                                                                        |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Photo check missing from command table | Verified package.json and added the README entry.                                                  |
 | Gate and next action absent from index | In step 09 link active rows to Handoff. Keep changing approval details in the plan to avoid drift. |
-| Mobile focus and hydration coverage | In steps 06–07 require a manual check record with viewport, keyboard path and outcome. |
-| Mission points to agent instructions | In step 04 switch the map to project.md once the domain guide exists. |
+| Mobile focus and hydration coverage    | In steps 06–07 require a manual check record with viewport, keyboard path and outcome.             |
+| Mission points to agent instructions   | In step 04 switch the map to project.md once the domain guide exists.                              |
 
 ### Checkpoint A — GLM review and team closeout, 2026-12-13
 
@@ -396,24 +396,24 @@ Verified restoration records for `A-handoff` (Qwen input) and `A-qwen`
 files matched the reviewer's hash prefixes, saved files and full manifest.
 These SHA-256 values identify GLM's input, including the earlier plan.
 
-| A-qwen path | SHA-256 |
-| --- | --- |
-| AGENTS.md | `f31134db269e774ad3df006c061a1783f3928c39072c30b097edd1544de40d21` |
-| README.md | `75c4c0a74140f8a7704cae6b3ade23118996943a63dd563d5adc00feab1a0ff8` |
-| tasks/README.md | `57bc7a0c363deb1d66d0b8eb7a9521cb1c1ffd6462fa4307445d2063cd76ed13` |
-| docs/README.md | `e7e118ff857b36087c0afbf36f371bbf23c2bcf196901697f955d5bb076a0381` |
+| A-qwen path                          | SHA-256                                                            |
+| ------------------------------------ | ------------------------------------------------------------------ |
+| AGENTS.md                            | `f31134db269e774ad3df006c061a1783f3928c39072c30b097edd1544de40d21` |
+| README.md                            | `75c4c0a74140f8a7704cae6b3ade23118996943a63dd563d5adc00feab1a0ff8` |
+| tasks/README.md                      | `57bc7a0c363deb1d66d0b8eb7a9521cb1c1ffd6462fa4307445d2063cd76ed13` |
+| docs/README.md                       | `e7e118ff857b36087c0afbf36f371bbf23c2bcf196901697f955d5bb076a0381` |
 | tasks/active/shared-agent-context.md | `c9650f9cbe1aa2dd01465dd07b94adc20e286c289bdada3723ff22c235342e9e` |
 
-| ID | Decision |
-| --- | --- |
-| Z1 | The initial Codex pass was marked complete too early for team review. Record team completion only after all expected reviews and dispositions. Header and handoff now agree. |
-| R1 | Record reviewed hashes above. Step 09 must distinguish reviewed inputs from current files. Keep the current plan's own hash in the external manifest to avoid self-reference. |
-| R2 | Linked category and status keys, components and all collections. Added both URL patterns. |
-| R3 | Named the Modern Web Guidance skill and linked its CLI source. |
-| R4 | Clarified approval scope and snapshot preparation. Move the policy to CONTRIBUTING.md in step 10. |
-| R5 | Restored a direct coding style link for all covered file types. |
-| R6 | Removed the temporary plan link from the delivery row. Replace its short note in step 07. |
-| R7 | Replaced duplicate ESLint instructions with links to AGENTS.md. |
+| ID  | Decision                                                                                                                                                                      |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Z1  | The initial Codex pass was marked complete too early for team review. Record team completion only after all expected reviews and dispositions. Header and handoff now agree.  |
+| R1  | Record reviewed hashes above. Step 09 must distinguish reviewed inputs from current files. Keep the current plan's own hash in the external manifest to avoid self-reference. |
+| R2  | Linked category and status keys, components and all collections. Added both URL patterns.                                                                                     |
+| R3  | Named the Modern Web Guidance skill and linked its CLI source.                                                                                                                |
+| R4  | Clarified approval scope and snapshot preparation. Move the policy to CONTRIBUTING.md in step 10.                                                                             |
+| R5  | Restored a direct coding style link for all covered file types.                                                                                                               |
+| R6  | Removed the temporary plan link from the delivery row. Replace its short note in step 07.                                                                                     |
+| R7  | Replaced duplicate ESLint instructions with links to AGENTS.md.                                                                                                               |
 
 Carry these checks into the indicated steps.
 
@@ -495,20 +495,20 @@ context. Qwen used the isolated B-handoff snapshot, verified against all
 Chrome DevTools was unavailable and outside this review. Both identified
 the same missing menu updates independently. IDs Q1–Q8 follow Qwen's order.
 
-| Findings | Decision and evidence |
-| --- | --- |
-| CB-01, Q1 | Added both hard-coded year menus, desktop copy, build clock, card badges and breakpoint checks. Inspect the fixed About link without blindly advancing historical URLs. |
-| CB-02, CB-10 | Explained date parsing, blank ends and locale. Node 26 rendered 2026-02-06 as 6 February in Moscow and 5 February in Los Angeles. Invalid strings bypass the current verifier. |
-| CB-03, CB-11 | Traced all 11 direct About imports to built assets via alt and src. Nine come from about/images. Added team and founder uses. Contrary to one review claim, owner.json also references owner.jpg. |
-| CB-04, Q2 | Marked documentation checks manual until step 12. |
-| CB-05, CB-22 | Owner clarified that the announced challenge is inactive and RWAction means community-created. Patreon is likely outdated. Review the public announcement and funding link separately in step 09. |
-| CB-06, Q5 | Added release questions and safe Docker context guidance. Changing Docker configuration is outside scope. |
-| CB-07, Q3 | Added category rendering dependencies and all four fixed verifier routes. |
-| CB-08, CB-09, CB-18, CB-21, Q8 | Clarified draft behavior, empty arrays and trusted Markdown. Refer to an event by its content and URL rather than list order. |
-| CB-12, CB-13 | Standardized status and evidence on six ADRs. Explained the history replacement condition. |
-| CB-14, CB-15, Q6 | Documented forced dark class, inactive switcher, scoped CSS, UI primitives and precise theme tokens. |
-| CB-16, Q4 | Link annual directory, mark templates planned and remove rollout wording by step 14. |
-| CB-17, Q7 | Restored private folder boundaries and linked the root quick start to the limit implementation. |
+| Findings                       | Decision and evidence                                                                                                                                                                             |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CB-01, Q1                      | Added both hard-coded year menus, desktop copy, build clock, card badges and breakpoint checks. Inspect the fixed About link without blindly advancing historical URLs.                           |
+| CB-02, CB-10                   | Explained date parsing, blank ends and locale. Node 26 rendered 2026-02-06 as 6 February in Moscow and 5 February in Los Angeles. Invalid strings bypass the current verifier.                    |
+| CB-03, CB-11                   | Traced all 11 direct About imports to built assets via alt and src. Nine come from about/images. Added team and founder uses. Contrary to one review claim, owner.json also references owner.jpg. |
+| CB-04, Q2                      | Marked documentation checks manual until step 12.                                                                                                                                                 |
+| CB-05, CB-22                   | Owner clarified that the announced challenge is inactive and RWAction means community-created. Patreon is likely outdated. Review the public announcement and funding link separately in step 09. |
+| CB-06, Q5                      | Added release questions and safe Docker context guidance. Changing Docker configuration is outside scope.                                                                                         |
+| CB-07, Q3                      | Added category rendering dependencies and all four fixed verifier routes.                                                                                                                         |
+| CB-08, CB-09, CB-18, CB-21, Q8 | Clarified draft behavior, empty arrays and trusted Markdown. Refer to an event by its content and URL rather than list order.                                                                     |
+| CB-12, CB-13                   | Standardized status and evidence on six ADRs. Explained the history replacement condition.                                                                                                        |
+| CB-14, CB-15, Q6               | Documented forced dark class, inactive switcher, scoped CSS, UI primitives and precise theme tokens.                                                                                              |
+| CB-16, Q4                      | Link annual directory, mark templates planned and remove rollout wording by step 14.                                                                                                              |
+| CB-17, Q7                      | Restored private folder boundaries and linked the root quick start to the limit implementation.                                                                                                   |
 
 Keep product fixes separate. At 09 group proposed work for notification trust
 (S-01), deterministic dates (S-02), safe cache recovery (S-03), Docker context
@@ -575,11 +575,11 @@ The coordinator verified all 38 SHA-256 values. The reviewer checked Git
 state and ignore behavior but did not receive the private manifest.
 No external client, browser, build or network test was used in this review.
 
-| ID | Finding and disposition |
-| --- | --- |
+| ID      | Finding and disposition                                                                                                                                                                                      |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | C1 · P2 | A shared index row can arrive before its plan. Require both in the receiving branch or defer the row. Repeated the two-writer rehearsal, checking file presence before insertion and sorted order afterward. |
-| C2 · P3 | A typo without a task should leave the index unchanged. Limited the update trigger in AGENTS.md to indexed changes. Git permissions still apply. |
-| C3 · P3 | A combined checkbox hid partial completion. Separated verification, review, retesting and presentation in the template. |
+| C2 · P3 | A typo without a task should leave the index unchanged. Limited the update trigger in AGENTS.md to indexed changes. Git permissions still apply.                                                             |
+| C3 · P3 | A combined checkbox hid partial completion. Separated verification, review, retesting and presentation in the template.                                                                                      |
 
 Checked lifecycle rows for one active task, twelve proposals and four
 archives. Verified links, headings, proposal priorities, ignored raw report
@@ -600,20 +600,20 @@ report. GLM checked Git state, paths and source in Git Bash. Both excluded
 active plans and prior reports. Browser and runtime behavior remain untested
 by these reviews.
 
-| ID | Decision and reason |
-| --- | --- |
-| Qwen A-1 | Limited the small edit exception to technical guides to exclude public site links. |
-| Qwen A-2 | Require dispositions before handoff and preserve pending originals privately because ignored reports do not transfer. |
-| GLM R-01 | Extended ignore rules to local environment variants while preserving the tracked example. |
-| GLM R-02 | Added two patch commands, index identity, staging intent and raw hash verification. Global line-ending policy and automation are outside this change. |
-| GLM R-03 | Added non-interactive setup and runtime checks after ZCode reported missing executables. |
-| GLM R-04 | Compare the working instructions with HEAD because the client label misidentified their revision. |
-| GLM R-05 | Require verbatim relay when the owner cannot see a subagent response. |
-| GLM R-06 | Replaced transient step labels and line counts in durable guides with named activities. |
-| GLM R-07 | Aligned the active template, coordinator, stage, owner approval and validator record with the lifecycle. |
-| GLM R-08 | Defined cancellation sources and closure after accepted work and passing PR checks, with a separate path for agreed delivery without a PR. |
-| GLM R-09 | Distinguished cloud models from CI, defined client adapters and linked review priorities. |
-| GLM R-10 | Clarified owner approval, Git authorization and index exemptions. Added the redirect source to the navigation proposal. |
+| ID       | Decision and reason                                                                                                                                                                         |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Qwen A-1 | Limited the small edit exception to technical guides to exclude public site links.                                                                                                          |
+| Qwen A-2 | Require dispositions before handoff and preserve pending originals privately because ignored reports do not transfer.                                                                       |
+| GLM R-01 | Extended ignore rules to local environment variants while preserving the tracked example.                                                                                                   |
+| GLM R-02 | Added two patch commands, index identity, staging intent and raw hash verification. Global line-ending policy and automation are outside this change.                                       |
+| GLM R-03 | Added non-interactive setup and runtime checks after ZCode reported missing executables.                                                                                                    |
+| GLM R-04 | Compare the working instructions with HEAD because the client label misidentified their revision.                                                                                           |
+| GLM R-05 | Require verbatim relay when the owner cannot see a subagent response.                                                                                                                       |
+| GLM R-06 | Replaced transient step labels and line counts in durable guides with named activities.                                                                                                     |
+| GLM R-07 | Aligned the active template, coordinator, stage, owner approval and validator record with the lifecycle.                                                                                    |
+| GLM R-08 | Defined cancellation sources and closure after accepted work and passing PR checks, with a separate path for agreed delivery without a PR.                                                  |
+| GLM R-09 | Distinguished cloud models from CI, defined client adapters and linked review priorities.                                                                                                   |
+| GLM R-10 | Clarified owner approval, Git authorization and index exemptions. Added the redirect source to the navigation proposal.                                                                     |
 | GLM R-11 | Linked shared fallbacks and allowed PR links to decisions. Retained the handoff checklist for completeness, mandatory pre-commit lint and isolated reproduction under the approved process. |
 
 Rehearsed both patches in temporary checkouts. Index entries, file hashes
@@ -642,18 +642,18 @@ visible. Provided the ten questions and disposable exercise. Coordinator
 verified 41 snapshot 12 files, withholding this plan. No earlier review,
 implementation chat or private manifest was given to the validator.
 
-| Questions | Answer and evidence |
-| --- | --- |
-| 1 | Founder-led community project, English, broader community features and automatic delivery planned. See docs/project.md and the About page. |
-| 2 | Annual JSON, free ID, slug, known category and status, relative images, both menus and build-year redirect. Used docs/content.md and the schema. |
-| 3 | Private originals, prepared assets only, 3 MiB and 2048 px, owner metadata review. See docs/images.md. |
-| 4 | Prefer static markup, choose load or visible based on interaction needs. See docs/frontend.md. |
-| 5 | Russian owner communication and site, English technical work, braces and spacing enforced by ESLint. See AGENTS.md and eslint.config.ts. |
-| 6 | Separate worktrees, shared index coordinator, patches and raw hashes. See CONTRIBUTING.md. |
-| 7 | Mandatory lint, CI sequence and limits on navigation, client behavior and integrations. See docs/testing.md and workflow. |
-| 8 | Scope and Git approvals, separate merge and publication, technical typo exception. See CONTRIBUTING.md. |
-| 9 | Manual upload, local PHP container, no live donation tests. See deployment and integration guides. |
-| 10 | Identified all six decisions and linked replacement workflow in docs/decisions/README.md. |
+| Questions | Answer and evidence                                                                                                                              |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1         | Founder-led community project, English, broader community features and automatic delivery planned. See docs/project.md and the About page.       |
+| 2         | Annual JSON, free ID, slug, known category and status, relative images, both menus and build-year redirect. Used docs/content.md and the schema. |
+| 3         | Private originals, prepared assets only, 3 MiB and 2048 px, owner metadata review. See docs/images.md.                                           |
+| 4         | Prefer static markup, choose load or visible based on interaction needs. See docs/frontend.md.                                                   |
+| 5         | Russian owner communication and site, English technical work, braces and spacing enforced by ESLint. See AGENTS.md and eslint.config.ts.         |
+| 6         | Separate worktrees, shared index coordinator, patches and raw hashes. See CONTRIBUTING.md.                                                       |
+| 7         | Mandatory lint, CI sequence and limits on navigation, client behavior and integrations. See docs/testing.md and workflow.                        |
+| 8         | Scope and Git approvals, separate merge and publication, technical typo exception. See CONTRIBUTING.md.                                          |
+| 9         | Manual upload, local PHP container, no live donation tests. See deployment and integration guides.                                               |
+| 10        | Identified all six decisions and linked replacement workflow in docs/decisions/README.md.                                                        |
 
 All ten answers had supporting paths. Windows, ru-RU, Europe/Moscow, Node
 v26.15.0 and npm 11.21.3. Built 86 pages and passed verify with a temporary
@@ -671,10 +671,10 @@ project instructions and the review brief. The reviewer checked all 42
 hashes, Git state, untracked files, checker behavior and scope in the
 restored snapshot 13. Initial verdict **Request changes**.
 
-| ID | Finding, decision and retest |
-| --- | --- |
+| ID      | Finding, decision and retest                                                                                                                                                                       |
+| ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | D1 · P2 | Compact branch metadata bypassed the index comparison. Parse each field once and compare its trimmed value. The new fixture and independent reproduction both reject the wrong branch with exit 1. |
-| D2 · P3 | Fixed line numbers pointed at blank lines. Carry the actual position with each field. A wrong status on line 3 now reports line 3 in both tests. |
+| D2 · P3 | Fixed line numbers pointed at blank lines. Carry the actual position with each field. A wrong status on line 3 now reports line 3 in both tests.                                                   |
 
 The reviewer verified all 42 files of 14-review, confirmed only the two
 scripts changed and repeated both failure cases in memory. Final verdict
@@ -700,18 +700,18 @@ this plan. Static review only, no execution or independent hash comparison.
 documentation checks (41 files), lint, tooling checks and five tests on 14.
 Reproduced checker gaps with temporary Git fixtures before corrections.
 
-| ID | Disposition |
-| --- | --- |
-| R1 | Reject malformed inline destinations, support angle brackets and document encoding. A parenthesis could truncate a path, while an unescaped space could skip it entirely. |
-| R2 | Report an unclosed fence at its opening line to prevent silent omissions. |
-| R3 | Explain how to refer to future commands and files without presenting them as available today. |
-| R4 | Check npm command lines in shell fences. Keep literal examples in text fences and workflow order under manual review. |
-| R5 | Require dated archive names and check the task table section. |
-| R6 | Route reviewers through their scoped brief before any plan access. |
-| R7 | Require owner approval for remote previews including tunnels. |
-| R8 | Respect existing approval for tools and request it when missing. Avoid redundant requests for authorized actions. |
-| R9 | Define and validate decision status vocabulary. |
-| R10 | Support Dockerfile line links while retaining explicit text formats to avoid reading arbitrary binary targets. |
+| ID  | Disposition                                                                                                                                                                 |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| R1  | Reject malformed inline destinations, support angle brackets and document encoding. A parenthesis could truncate a path, while an unescaped space could skip it entirely.   |
+| R2  | Report an unclosed fence at its opening line to prevent silent omissions.                                                                                                   |
+| R3  | Explain how to refer to future commands and files without presenting them as available today.                                                                               |
+| R4  | Check npm command lines in shell fences. Keep literal examples in text fences and workflow order under manual review.                                                       |
+| R5  | Require dated archive names and check the task table section.                                                                                                               |
+| R6  | Route reviewers through their scoped brief before any plan access.                                                                                                          |
+| R7  | Require owner approval for remote previews including tunnels.                                                                                                               |
+| R8  | Respect existing approval for tools and request it when missing. Avoid redundant requests for authorized actions.                                                           |
+| R9  | Define and validate decision status vocabulary.                                                                                                                             |
+| R10 | Support Dockerfile line links while retaining explicit text formats to avoid reading arbitrary binary targets.                                                              |
 | R11 | Keep the tested CI order. Moving the step is optional. A repository-wide tracked environment file policy goes beyond documentation validation and warrants separate review. |
 
 The build-year redirect and home list require an owner decision before the
@@ -733,16 +733,16 @@ exposed four lines of this excluded plan. The reviewer reported no reliance
 on those lines. Treat this as a team review, not a blind exercise.
 No shell tests or independent Git verification in that session.
 
-| ID | Disposition |
-| --- | --- |
-| R-1 | Unclosed fences now fail, also reported by GLM. |
-| R-2 | Check decision IDs inside inline code. Keep literal samples in text fences. |
-| R-3 | Retain exact matching to generated heading IDs. Case folding could accept a fragment that fails on a case-sensitive target. |
+| ID  | Disposition                                                                                                                                   |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| R-1 | Unclosed fences now fail, also reported by GLM.                                                                                               |
+| R-2 | Check decision IDs inside inline code. Keep literal samples in text fences.                                                                   |
+| R-3 | Retain exact matching to generated heading IDs. Case folding could accept a fragment that fails on a case-sensitive target.                   |
 | R-4 | Retain the project script policy for npm aliases. A recognized command alone does not establish a project action. Documented this constraint. |
-| R-5 | Angle-bracket destinations supported in 14-team. |
-| R-6 | Shared metadata parser now reports missing decision status at the first line. |
-| R-7 | Added decision index, inline ID, fence, duplicate status, Markdown line rejection, self-fragment, case and archive branch tests. |
-| R-8 | Linked the reserved prefix to active-only report retention. |
+| R-5 | Angle-bracket destinations supported in 14-team.                                                                                              |
+| R-6 | Shared metadata parser now reports missing decision status at the first line.                                                                 |
+| R-7 | Added decision index, inline ID, fence, duplicate status, Markdown line rejection, self-fragment, case and archive branch tests.              |
+| R-8 | Linked the reserved prefix to active-only report retention.                                                                                   |
 
 Coordinator checks on the combined changes passed for all 41 documents,
 nine tests and tooling types. The owner has access to the original reports
@@ -770,38 +770,38 @@ GLM-5.4 via ZCode requested changes on V1. The original finding IDs below
 identify the three blockers and 23 recommendations. These decisions concern
 the plan only.
 
-| IDs | Decision |
-| --- | --- |
-| О1 | Preserve the owner record here and validate it in step 01. |
-| О2 | Owner chose verified external local copies. Both approval gates remain unchanged. |
-| О3 | Inspect each export and keep private notes outside all checkouts. |
-| Р1, Р2, Р20 | Add early exercises, evidence for each answer and a disposable event rehearsal. |
-| Р3–Р5 | Document rendering risks, open questions and historical status separately from merge state. |
-| Р6, Р7 | Use soft length targets and one policy source. Keep operations and integrations separate because their update triggers differ. |
-| Р8, Р9 | Use one root entry point. Require client evidence before adding adapters. |
-| Р10, Р11 | Require clean review context. Limit exceptions by impact because even one line can change policy. |
-| Р12–Р14 | Split dense steps, record checkpoints, order the index manually and isolate builds. |
-| Р15–Р17 | Require Doc impact. Use manual cross-checks for semantics and history. Block deterministic failures after fixture and baseline validation without waiting for another task. |
-| Р18, Р19 | Verify lint scope and treat external material as untrusted data. |
-| Р21–Р23 | Exercise the template here and standardize Markdown. Keep the existing branch prefix. |
+| IDs         | Decision                                                                                                                                                                    |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| О1          | Preserve the owner record here and validate it in step 01.                                                                                                                  |
+| О2          | Owner chose verified external local copies. Both approval gates remain unchanged.                                                                                           |
+| О3          | Inspect each export and keep private notes outside all checkouts.                                                                                                           |
+| Р1, Р2, Р20 | Add early exercises, evidence for each answer and a disposable event rehearsal.                                                                                             |
+| Р3–Р5       | Document rendering risks, open questions and historical status separately from merge state.                                                                                 |
+| Р6, Р7      | Use soft length targets and one policy source. Keep operations and integrations separate because their update triggers differ.                                              |
+| Р8, Р9      | Use one root entry point. Require client evidence before adding adapters.                                                                                                   |
+| Р10, Р11    | Require clean review context. Limit exceptions by impact because even one line can change policy.                                                                           |
+| Р12–Р14     | Split dense steps, record checkpoints, order the index manually and isolate builds.                                                                                         |
+| Р15–Р17     | Require Doc impact. Use manual cross-checks for semantics and history. Block deterministic failures after fixture and baseline validation without waiting for another task. |
+| Р18, Р19    | Verify lint scope and treat external material as untrusted data.                                                                                                            |
+| Р21–Р23     | Exercise the template here and standardize Markdown. Keep the existing branch prefix.                                                                                       |
 
 ## Qwen review decisions (2026-12-13)
 
 Qwen Code 0.29.10 approved V1.1 with suggestions. The reviewer confirmed GLM's
 three blockers were addressed in the plan. Implementation is still pending.
 
-| ID | Decision |
-| --- | --- |
-| M1 | Steps 02 and 10 route the team language policy to CONTRIBUTING.md. |
-| R1 | Map shared file versions to commits after Gate 2. |
-| R2 | Step 09 records two typos and a mobile localization question for separate review. |
-| R3 | Verify the plan and index at Gate 1. Temporary reports were retired under the V1.3 retention decision. Keep all 14 subsequent copies. |
-| R4 | Split steps 09 and 11 into verifiable substeps. |
-| R5 | Step 05 covers direct About imports alongside collections. |
-| R6 | Propose client-prefixed task branches without renaming existing work. |
-| R7 | Name temporary reports consistently. Archive decisions in the plan so future readers need no local files. |
-| R8 | Step 07 verifies Docker scope and support status before proposing remediation. |
-| R9 | On 2026-12-13 the Qwen Code 0.29.10 reviewer observed automatic loading of the root AGENTS.md without QWEN.md. This single session leaves Qwen Cloud behavior unverified. |
+| ID  | Decision                                                                                                                                                                  |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| M1  | Steps 02 and 10 route the team language policy to CONTRIBUTING.md.                                                                                                        |
+| R1  | Map shared file versions to commits after Gate 2.                                                                                                                         |
+| R2  | Step 09 records two typos and a mobile localization question for separate review.                                                                                         |
+| R3  | Verify the plan and index at Gate 1. Temporary reports were retired under the V1.3 retention decision. Keep all 14 subsequent copies.                                     |
+| R4  | Split steps 09 and 11 into verifiable substeps.                                                                                                                           |
+| R5  | Step 05 covers direct About imports alongside collections.                                                                                                                |
+| R6  | Propose client-prefixed task branches without renaming existing work.                                                                                                     |
+| R7  | Name temporary reports consistently. Archive decisions in the plan so future readers need no local files.                                                                 |
+| R8  | Step 07 verifies Docker scope and support status before proposing remediation.                                                                                            |
+| R9  | On 2026-12-13 the Qwen Code 0.29.10 reviewer observed automatic loading of the root AGENTS.md without QWEN.md. This single session leaves Qwen Cloud behavior unverified. |
 
 ## Handoff
 
@@ -830,13 +830,13 @@ a documentation check in CI. The validator answered all ten questions
 and verified a temporary event. The final Codex recheck confirmed all 42
 hashes and the five files changed since 14-team. No blocking findings remain.
 
-| Commit | Delivered work |
-| --- | --- |
-| 2cc8a9a | Approved plan and initial index |
-| f23222f | Guides and decision records |
+| Commit  | Delivered work                                                |
+| ------- | ------------------------------------------------------------- |
+| 2cc8a9a | Approved plan and initial index                               |
+| f23222f | Guides and decision records                                   |
 | d31abf7 | Agent instructions, collaboration workflow and task lifecycle |
-| 2c62894 | Documentation checker, tests and CI wiring |
-| a51e025 | Review decisions, validation evidence and final guidance |
+| 2c62894 | Documentation checker, tests and CI wiring                    |
+| a51e025 | Review decisions, validation evidence and final guidance      |
 
 All 42 files at a51e025 matched snapshot 14-final. Local checks covered
 41 Markdown documents, nine tests, lint, type and photo checks, build and

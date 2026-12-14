@@ -12,11 +12,11 @@ These are dated session observations from the shared context rollout.
 They describe the checkout at the time. Repeat after changing a client,
 mode, root directory, model or instruction file.
 
-| Client and mode | Date | Evidence | Result |
-| --- | --- | --- | --- |
-| Codex desktop, project session | 2026-12-13 | Initial project context contained the original coding policy. Fresh readers followed the updated root instructions and project guides. | Root guidance visible. Automatic refresh in an open chat unverified. |
-| ZCode Desktop, GLM-5.4 reported | 2026-12-13 | During collaboration review the client described the automatically loaded working AGENTS.md as checked in. Git showed unstaged edits. | Root file visible before tools alongside local memory and a Git summary. Effort and automatic reload unverified. |
-| Qwen Code 0.29.10, local CLI, cloud model | 2026-12-13 | Root instructions (qwen3.8-flash), guides (qwen3.8-max-0902) and collaboration (qwen3.8-2.4t-a95b) reviews reported AGENTS.md before file reads in plan mode with high effort configured. | No adapter required in these sessions. README and guides still need explicit reading. |
+| Client and mode                           | Date       | Evidence                                                                                                                                                                                  | Result                                                                                                           |
+| ----------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Codex desktop, project session            | 2026-12-13 | Initial project context contained the original coding policy. Fresh readers followed the updated root instructions and project guides.                                                    | Root guidance visible. Automatic refresh in an open chat unverified.                                             |
+| ZCode Desktop, GLM-5.4 reported           | 2026-12-13 | During collaboration review the client described the automatically loaded working AGENTS.md as checked in. Git showed unstaged edits.                                                     | Root file visible before tools alongside local memory and a Git summary. Effort and automatic reload unverified. |
+| Qwen Code 0.29.10, local CLI, cloud model | 2026-12-13 | Root instructions (qwen3.8-flash), guides (qwen3.8-max-0902) and collaboration (qwen3.8-2.4t-a95b) reviews reported AGENTS.md before file reads in plan mode with high effort configured. | No adapter required in these sessions. README and guides still need explicit reading.                            |
 
 The owner uses “Qwen Cloud” to mean the CLI arrangement above. No separate
 web workspace was tested. ZCode desktop observations do not establish CLI
@@ -64,16 +64,16 @@ and the permitted paths. A blind exercise may explicitly exclude the plan.
 Use named capabilities when available. Check the actual environment before
 assuming a skill, browser or connector is present.
 
-| Need | Preferred capability | If unavailable |
-| --- | --- | --- |
-| Clarify product intent | interview-me | Ask focused questions in Russian and record owner decisions separately from observations. |
-| Specify a change | spec-driven-development | Capture scope, exclusions and testable outcomes in the [task template](../tasks/templates/task.md). |
-| Sequence work | planning-and-task-breakdown | Split by dependency, assign paths and state checks, risks and recovery per step. |
-| Runtime | Pinned Node and npm in the agent shell | Follow [non-interactive setup](../README.md#development). Report blocked checks if the runtime is unavailable. |
-| Current library or CLI documentation | Context7 MCP | Follow the [tooling fallback](../AGENTS.md#choose-a-task) and record missing coverage. |
-| Frontend changes | Modern Web Guidance skill | Follow the [frontend fallback](../AGENTS.md#choose-a-task) before editing. |
-| Interactive checks | browser-testing-with-devtools | Use available browser tools or a manual [test record](frontend.md#two-regression-checks). Report untested behavior if no browser is available. |
-| Independent review | code-review-and-quality | Give a separate reviewer the [review brief](../tasks/templates/review.md). Self-checks alone do not establish independence. |
+| Need                                 | Preferred capability                   | If unavailable                                                                                                                                 |
+| ------------------------------------ | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Clarify product intent               | interview-me                           | Ask focused questions in Russian and record owner decisions separately from observations.                                                      |
+| Specify a change                     | spec-driven-development                | Capture scope, exclusions and testable outcomes in the [task template](../tasks/templates/task.md).                                            |
+| Sequence work                        | planning-and-task-breakdown            | Split by dependency, assign paths and state checks, risks and recovery per step.                                                               |
+| Runtime                              | Pinned Node and npm in the agent shell | Follow [non-interactive setup](../README.md#development). Report blocked checks if the runtime is unavailable.                                 |
+| Current library or CLI documentation | Context7 MCP                           | Follow the [tooling fallback](../AGENTS.md#choose-a-task) and record missing coverage.                                                         |
+| Frontend changes                     | Modern Web Guidance skill              | Follow the [frontend fallback](../AGENTS.md#choose-a-task) before editing.                                                                     |
+| Interactive checks                   | browser-testing-with-devtools          | Use available browser tools or a manual [test record](frontend.md#two-regression-checks). Report untested behavior if no browser is available. |
+| Independent review                   | code-review-and-quality                | Give a separate reviewer the [review brief](../tasks/templates/review.md). Self-checks alone do not establish independence.                    |
 
 If a client shows a subagent report only to its coordinator, relay the
 full text verbatim to the owner or share the original through the
