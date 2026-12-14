@@ -7,7 +7,9 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 ## Current work
 
-No active tasks.
+| Area     | Branch                 | Plan                                                                                                                                                                        | Status  |
+| -------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Security | codex/dependabot-audit | [Dependabot audit and remediation](active/dependabot-audit.md) · [Recheck 2026-12-28](active/dependabot-audit.md#follow-up) · [Handoff](active/dependabot-audit.md#handoff) | Blocked |
 
 ## Proposals
 
