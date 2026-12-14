@@ -7,9 +7,7 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 ## Current work
 
-| Area    | Branch                                | Plan                                                                                                                                        | Status |
-| ------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| Tooling | codex/formatting-and-markdown-quality | [Formatting and Markdown quality](active/formatting-and-markdown-quality.md) · [Handoff](active/formatting-and-markdown-quality.md#handoff) | Review |
+No active tasks.
 
 ## Proposals
 
@@ -35,13 +33,14 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 
 ## Archive
 
-| Area    | Branch                     | Plan                                                                                                                               | Status    |
-| ------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Context | codex/shared-agent-context | [Shared agent context](archive/2026-12-13-shared-agent-context.md) · [Summary](archive/2026-12-13-shared-agent-context.md#summary) | Completed |
-| History | master                     | [Git image history cleanup](archive/2026-12-12-git-image-history-cleanup.md)                                                       | Completed |
-| Tooling | codex/astro-modernization  | [TypeScript tooling migration](archive/2026-12-12-typescript-tooling-migration.md)                                                 | Completed |
-| Style   | codex/astro-modernization  | [ESLint statement style](archive/2026-12-12-eslint-style-rollout.md)                                                               | Completed |
-| Site    | codex/astro-modernization  | [Astro modernization](archive/2026-12-12-astro-modernization.md)                                                                   | Completed |
+| Area    | Branch                                | Plan                                                                                                                                                                | Status    |
+| ------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Tooling | codex/formatting-and-markdown-quality | [Formatting and Markdown quality](archive/2026-12-14-formatting-and-markdown-quality.md) · [Summary](archive/2026-12-14-formatting-and-markdown-quality.md#summary) | Completed |
+| Context | codex/shared-agent-context            | [Shared agent context](archive/2026-12-13-shared-agent-context.md) · [Summary](archive/2026-12-13-shared-agent-context.md#summary)                                  | Completed |
+| History | master                                | [Git image history cleanup](archive/2026-12-12-git-image-history-cleanup.md)                                                                                        | Completed |
+| Tooling | codex/astro-modernization             | [TypeScript tooling migration](archive/2026-12-12-typescript-tooling-migration.md)                                                                                  | Completed |
+| Style   | codex/astro-modernization             | [ESLint statement style](archive/2026-12-12-eslint-style-rollout.md)                                                                                                | Completed |
+| Site    | codex/astro-modernization             | [Astro modernization](archive/2026-12-12-astro-modernization.md)                                                                                                    | Completed |
 
 ## Lifecycle
 

@@ -1,10 +1,10 @@
 # Compare Oxfmt with Prettier and introduce Markdown linting
 
-Status: Review
+Status: Completed
 Branch: codex/formatting-and-markdown-quality
 Baseline: master at c4653269c6bd3784be9a9d8641d811bb1d7a81ea
 Task coordinator: Codex
-Stage: Gate 2 approved. Preparing draft PR and hosted checks.
+Stage: Archived after passing checks on the draft PR. Merge pending.
 
 ## Scope
 
@@ -209,7 +209,7 @@ as the write command. ADR-005 remains in force. Track the separate
       and repeat affected checks after corrections.
 - [x] 14. Gate 2. Present the reviewed result, exact diff, risks and
       proposed commits. Wait for authorization before any commit, push or PR.
-- [ ] 15. After authorization, separate tooling, mechanical changes and
+- [x] 15. After authorization, separate tooling, mechanical changes and
       documentation. For a reviewed mechanical commit, record its full SHA in
       [.git-blame-ignore-revs](../../.git-blame-ignore-revs) in a later commit.
       Verify CI on the English draft PR, archive per the [index](../README.md)
@@ -490,12 +490,23 @@ if needed, preserving unrelated work and the last working lockfile.
 ## Handoff
 
 - RWChallenge primary checkout, branch codex/formatting-and-markdown-quality.
-  Base and HEAD both c4653269c6bd3784be9a9d8641d811bb1d7a81ea.
+  Base c4653269c6bd3784be9a9d8641d811bb1d7a81ea.
+  Pre-archive revision 9deecb657751f407766b5e6b66786ef35c428ad1.
 - Recovery ID phase-C-02. The GLM review target remains phase-C-01.
-- Steps 01–14 complete. Check the branch, push, open the draft PR and
-  verify hosted CI before archiving. Keep the PR in draft for owner review.
+- Check the archive revision on GitHub. Keep the PR in draft until the
+  owner approves the next step. Merge and deployment remain separate.
 
 ## Summary
 
-Pending delivery. Record the decision, final measurements, CI, residual
-risks, PR and merge state here at closure.
+On 2026-12-14 the owner approved delivery in [draft PR #3](https://github.com/rwchallenge/rwch.org/pull/3).
+Retained Prettier after Oxfmt failed six of 42 measured Windows attempts.
+The existing CI entry point now checks ESLint, Markdown structure and
+formatting. The final local checks covered 49 Markdown files, 43 guides,
+nine tests, photo checks, 85 pages and output verification. Phase C matched
+all 448 baseline outputs. The [push run](https://github.com/rwchallenge/rwch.org/actions/runs/49187565392)
+and [PR run](https://github.com/rwchallenge/rwch.org/actions/runs/49187569930)
+passed at 9deecb6 before archival. See [PR checks](https://github.com/rwchallenge/rwch.org/pull/3/checks)
+for the archive revision.
+
+The [Tailwind proposal](../proposed/tailwind-astro-order.md) tracks the
+remaining Astro class ordering question. No merge or deployment occurred.
