@@ -1,0 +1,12 @@
+# Exclude generated output even when only this ignore file is loaded.
+dist/
+.astro/
+
+# Keep private material out of repository-wide formatting.
+/.git/
+/.agents/
+/.codex/
+/.env*
+/tasks/active/review-*.md
+/originals/
+/.image-cache/
