@@ -7,14 +7,14 @@ local dependency tree. Build may write tracked photos if originals exist.
 
 ## Select checks
 
-| Change | Automated checks | Manual evidence |
-| --- | --- | --- |
-| Docs | Run `npm run check:docs` and test checker changes with `npm test`. | Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
-| Content or routes | Build and verify | Inspect generated URLs, metadata, site navigation, year rollover and changed links. |
-| JPEGs or importer | Check staged photos, run tests, build and verify | Review orientation, metadata, crop, alt text and displayed size. |
-| UI | Lint, build and verify | [Keyboard, motion and layout checks](frontend.md#two-regression-checks), loading and JS comparison |
-| Scripts or configuration | Lint, tests and build, then verify output | Exercise failures and compare tracked files before and after. |
-| Integration | Build with public variables absent and inspect markup | Inspect links and form fields offline. See [integration limits](integrations.md). |
+| Change                   | Automated checks                                                   | Manual evidence                                                                                     |
+| ------------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| Docs                     | Run `npm run check:docs` and test checker changes with `npm test`. | Run `git diff --check`, inspect new files separately and follow instructions from a clean checkout. |
+| Content or routes        | Build and verify                                                   | Inspect generated URLs, metadata, site navigation, year rollover and changed links.                 |
+| JPEGs or importer        | Check staged photos, run tests, build and verify                   | Review orientation, metadata, crop, alt text and displayed size.                                    |
+| UI                       | Lint, build and verify                                             | [Keyboard, motion and layout checks](frontend.md#two-regression-checks), loading and JS comparison  |
+| Scripts or configuration | Lint, tests and build, then verify output                          | Exercise failures and compare tracked files before and after.                                       |
+| Integration              | Build with public variables absent and inspect markup              | Inspect links and form fields offline. See [integration limits](integrations.md).                   |
 
 Run `npm run lint:all` before any commit. For the complete local sequence
 matching [CI](../.github/workflows/check.yml), run from the root and stop

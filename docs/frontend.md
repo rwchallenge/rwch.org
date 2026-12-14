@@ -32,10 +32,10 @@ Keep static page structure in Astro. React components used solely to render
 markup can stay without a client directive. Add browser code when the visitor
 needs interaction. Check whether a parent already owns the interactive tree.
 
-| Timing | Existing examples | Review question |
-| --- | --- | --- |
-| client:load | Both headers in BaseLayout, HomeHero on home, PayYoomoney on support cards and eligible events | Does this need to be interactive immediately? CSS visibility alone does not prevent loading. |
-| client:visible | Event and team carousels, annual action FAQ and support FAQs | Does the static content work until the component reaches the viewport? |
+| Timing         | Existing examples                                                                              | Review question                                                                              |
+| -------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| client:load    | Both headers in BaseLayout, HomeHero on home, PayYoomoney on support cards and eligible events | Does this need to be interactive immediately? CSS visibility alone does not prevent loading. |
+| client:visible | Event and team carousels, annual action FAQ and support FAQs                                   | Does the static content work until the component reaches the viewport?                       |
 
 On an equivalent production build compare the same route before and after.
 In browser Network disable cache, reload at the same width, filter JS and

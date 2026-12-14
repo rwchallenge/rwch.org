@@ -28,18 +28,18 @@ component in [BaseLayout](../src/layouts/BaseLayout.astro). For example,
 
 ## Public routes
 
-| URL | How the path is chosen |
-| --- | --- |
-| `/` | Home hero, resources, current activities and community |
-| `/about/`, `/rwchallenge/` | Separate Astro pages |
-| `/actions/<year>/` | One list per actions collection entry |
-| `/actions/<year>/<slug>/` | One detail per annual array item |
-| `/teams/<slug>/` | Team Markdown entry ID |
-| `/resources/`, `/resources/<slug>/` | Index and resource Markdown entry IDs |
-| `/support/`, `/support/football/`, `/support/volleyball/` | General and team support pages |
-| `/robots.txt` | [Static endpoint](../src/pages/robots.txt.ts) points to the sitemap index |
-| `/sitemap-index.xml`, `/sitemap-0.xml` | Generated sitemap index and current page list |
-| `/PayYoomoneyNotification.php` | Copied [notification handler](../public/PayYoomoneyNotification.php). Never invoke it during route checks. |
+| URL                                                       | How the path is chosen                                                                                     |
+| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `/`                                                       | Home hero, resources, current activities and community                                                     |
+| `/about/`, `/rwchallenge/`                                | Separate Astro pages                                                                                       |
+| `/actions/<year>/`                                        | One list per actions collection entry                                                                      |
+| `/actions/<year>/<slug>/`                                 | One detail per annual array item                                                                           |
+| `/teams/<slug>/`                                          | Team Markdown entry ID                                                                                     |
+| `/resources/`, `/resources/<slug>/`                       | Index and resource Markdown entry IDs                                                                      |
+| `/support/`, `/support/football/`, `/support/volleyball/` | General and team support pages                                                                             |
+| `/robots.txt`                                             | [Static endpoint](../src/pages/robots.txt.ts) points to the sitemap index                                  |
+| `/sitemap-index.xml`, `/sitemap-0.xml`                    | Generated sitemap index and current page list                                                              |
+| `/PayYoomoneyNotification.php`                            | Copied [notification handler](../public/PayYoomoneyNotification.php). Never invoke it during route checks. |
 
 There is no project 404 page in the current build. Confirm missing-page
 behavior with the host rather than assuming a particular fallback.
@@ -47,22 +47,22 @@ behavior with the host rather than assuming a particular fallback.
 Three additional pages use a timed HTML refresh in static output. Check the
 generated destination as well as the source. The sitemap filter omits them.
 
-| From | Destination |
-| --- | --- |
-| `/actions/` | `/actions/<build-year>/` using the build machine's current year |
-| `/teams/` | `/teams/football/` |
-| `/support/rw/` | `/support/` |
+| From           | Destination                                                     |
+| -------------- | --------------------------------------------------------------- |
+| `/actions/`    | `/actions/<build-year>/` using the build machine's current year |
+| `/teams/`      | `/teams/football/`                                              |
+| `/support/rw/` | `/support/`                                                     |
 
 When changing routes, inspect [Head](../src/components/Head.astro), canonical
 URLs, links from other pages, sitemap filtering and [verification](../scripts/verify.ts).
 
 ## Directory map
 
-| Location | Responsibility |
-| --- | --- |
-| src/pages, src/layouts | Route assembly, shared HTML shell and metadata |
-| src/content, src/content.config.ts | Data files, prepared photos and collection schemas |
-| src/components, src/styles, src/utils | Reusable UI, presentation and helpers |
-| public, dist | Copied source assets and generated release output respectively |
-| scripts, .github/workflows | Local tooling and automated checks |
-| docs, tasks | Current guides and work history |
+| Location                              | Responsibility                                                 |
+| ------------------------------------- | -------------------------------------------------------------- |
+| src/pages, src/layouts                | Route assembly, shared HTML shell and metadata                 |
+| src/content, src/content.config.ts    | Data files, prepared photos and collection schemas             |
+| src/components, src/styles, src/utils | Reusable UI, presentation and helpers                          |
+| public, dist                          | Copied source assets and generated release output respectively |
+| scripts, .github/workflows            | Local tooling and automated checks                             |
+| docs, tasks                           | Current guides and work history                                |

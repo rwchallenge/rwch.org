@@ -13,13 +13,13 @@ examples intact. See [project scope](docs/project.md) for future languages.
 
 ## Roles
 
-| Role | Accountable for |
-| --- | --- |
-| Owner | Product scope, priorities, publication of photos, final engineering decisions, release and approvals |
-| Planner | Evidence, open questions, risks, dependencies, steps and acceptance criteria |
-| Implementer | Scoped changes, tests, documentation and a reproducible handoff |
-| Reviewer | Independent findings on a specific version, delivered unchanged to the owner |
-| Validator | Trying the documented workflow in a fresh context and recording gaps |
+| Role        | Accountable for                                                                                      |
+| ----------- | ---------------------------------------------------------------------------------------------------- |
+| Owner       | Product scope, priorities, publication of photos, final engineering decisions, release and approvals |
+| Planner     | Evidence, open questions, risks, dependencies, steps and acceptance criteria                         |
+| Implementer | Scoped changes, tests, documentation and a reproducible handoff                                      |
+| Reviewer    | Independent findings on a specific version, delivered unchanged to the owner                         |
+| Validator   | Trying the documented workflow in a fresh context and recording gaps                                 |
 
 A contributor can plan and implement the same task. Use a different reviewer
 for independent review. Give the validator an exercise without its solution.

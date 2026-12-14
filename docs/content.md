@@ -43,15 +43,15 @@ before inserting it. Remove test data after checking the generated page.
 }
 ```
 
-| Field | Editorial check |
-| --- | --- |
-| status | Target means planned, Active ongoing and Archive finished. Only the first two appear on the current-year home list and expose event support. Annual lists include finished entries. |
-| begin, end | Use a valid date such as `2026-02-06`. Omit unknown dates in new data. Existing entries also use `"end": ""` for an unknown end. |
-| url, place | Supply a complete URL. A place needs name, url and address together. |
+| Field           | Editorial check                                                                                                                                                                                       |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| status          | Target means planned, Active ongoing and Archive finished. Only the first two appear on the current-year home list and expose event support. Annual lists include finished entries.                   |
+| begin, end      | Use a valid date such as `2026-02-06`. Omit unknown dates in new data. Existing entries also use `"end": ""` for an unknown end.                                                                      |
+| url, place      | Supply a complete URL. A place needs name, url and address together.                                                                                                                                  |
 | welcome, result | Each needs header and an array of content strings. An image is optional. The renderer joins strings without separators and inserts raw HTML. Review every tag and link. Never paste untrusted markup. |
-| images | Supply relative paths such as `./images/2026/kvl-m1-r1/01.jpg`. Omit the key when empty. The schema accepts `[]` but the page can still show the photo heading. |
-| video | Check the actual embed. The component recognizes YouTube and parses VK links containing `/video<owner>_<id>`. Extra URL parameters can disrupt that parsing. |
-| pubDate | The schema expects a Date and does not convert a JSON string here. Leave it out unless the loader and schema have been tested together. |
+| images          | Supply relative paths such as `./images/2026/kvl-m1-r1/01.jpg`. Omit the key when empty. The schema accepts `[]` but the page can still show the photo heading.                                       |
+| video           | Check the actual embed. The component recognizes YouTube and parses VK links containing `/video<owner>_<id>`. Extra URL parameters can disrupt that parsing.                                          |
+| pubDate         | The schema expects a Date and does not convert a JSON string here. Leave it out unless the loader and schema have been tested together.                                                               |
 
 ## Check rendered dates
 
