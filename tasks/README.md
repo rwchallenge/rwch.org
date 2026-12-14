@@ -7,10 +7,9 @@ Follow [owner approvals](../CONTRIBUTING.md#approvals) and the
 
 ## Current work
 
-| Area     | Branch                     | Plan                                                                                                                                                                        | Status  |
-| -------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| Content  | zcode/actions-2026-refresh | [Refresh activities for season 2026/2027](active/actions-2026-refresh.md)                                                                                                   | Active  |
-| Security | codex/dependabot-audit     | [Dependabot audit and remediation](active/dependabot-audit.md) · [Recheck 2026-12-28](active/dependabot-audit.md#follow-up) · [Handoff](active/dependabot-audit.md#handoff) | Blocked |
+| Area     | Branch                 | Plan                                                                                                                                                                        | Status  |
+| -------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Security | codex/dependabot-audit | [Dependabot audit and remediation](active/dependabot-audit.md) · [Recheck 2026-12-28](active/dependabot-audit.md#follow-up) · [Handoff](active/dependabot-audit.md#handoff) | Blocked |
 
 ## Proposals
 
@@ -39,6 +38,7 @@ Escalate an immediate stop condition as P0. Priority never grants permission.
 
 | Area    | Branch                                | Plan                                                                                                                                                                | Status    |
 | ------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Content | zcode/actions-2026-refresh            | [Refresh activities for season 2026/2027](archive/2026-12-14-actions-2026-refresh.md) · [Summary](archive/2026-12-14-actions-2026-refresh.md#summary)               | Completed |
 | Tooling | codex/formatting-and-markdown-quality | [Formatting and Markdown quality](archive/2026-12-14-formatting-and-markdown-quality.md) · [Summary](archive/2026-12-14-formatting-and-markdown-quality.md#summary) | Completed |
 | Context | codex/shared-agent-context            | [Shared agent context](archive/2026-12-13-shared-agent-context.md) · [Summary](archive/2026-12-13-shared-agent-context.md#summary)                                  | Completed |
 | History | master                                | [Git image history cleanup](archive/2026-12-12-git-image-history-cleanup.md)                                                                                        | Completed |

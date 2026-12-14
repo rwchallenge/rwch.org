@@ -1,10 +1,10 @@
 # Refresh current activities for season 2026/2027
 
-Status: Active
+Status: Completed
 Branch: zcode/actions-2026-refresh
 Baseline: 56cc76bedd0506bc1115d3c37e7480c514e0faaa (master)
 Task coordinator: ZCode agent
-Stage: Gate 2 approved for draft PR delivery
+Stage: Archived after passing checks on the draft PR. Merge pending.
 
 ## Scope
 
@@ -675,11 +675,25 @@ in the Proposals table.
   is recorded in the coordinator chat note (outside Git).
 - Implementation, local verification and independent review are complete.
   The owner approved draft PR delivery on 2026-12-14.
-- Deliver the approved commit and verify the push and PR workflows.
-  Use the draft PR for the published revision and CI evidence.
-  Merge and publication remain separate owner decisions.
+- Draft PR #5 contains the approved result. The push and pull request
+  workflows passed on the implementation revision. The PR checks show
+  CI status for the archive revision. Merge and publication remain
+  separate owner decisions.
 
 ## Summary
 
-To be recorded at closure: delivered scope, evidence, residual risks and
-follow-ups. PR, CI, merge and deployment status are tracked separately.
+On 2026-12-14 the owner approved delivery in [draft PR #5](https://github.com/rwchallenge/rwch.org/pull/5).
+The 2026 activity list now has four current KVL records and two new
+archived football events. Four existing events were archived. The
+team pages and galleries use 32 prepared JPEGs. The archived welcome
+rule preserves the image when an invitation is hidden.
+
+The implementation revision `46b53c3` passed local documentation, photo
+and lint checks, nine tests, the 91-page build and output verification.
+The [push run](https://github.com/rwchallenge/rwch.org/actions/runs/49378454665) and
+[pull request run](https://github.com/rwchallenge/rwch.org/actions/runs/49378472112) passed before archival.
+See [PR checks](https://github.com/rwchallenge/rwch.org/pull/5/checks) for the archive revision.
+
+The [2027 rollover proposal](../proposed/year-rollover-2027.md) tracks
+the first build of the new year. The PR was open as a draft at archival.
+Merge and publication remain pending.
